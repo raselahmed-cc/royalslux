@@ -1,0 +1,77 @@
+2026-04-29T20:54:34+00:00 DEBUG #7782 - [New Request] GET /wp-admin/admin.php
+2026-04-29T20:54:34+00:00 DEBUG #7782 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-04-29T20:54:34+00:00 WARNING #7782 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-04-29T20:54:38+00:00 DEBUG #8175 - [New Request] GET /index.php/wp-json/wc/v3/wc_paypal/webhooks
+2026-04-29T20:54:38+00:00 DEBUG #8175 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-04-29T20:55:00+00:00 DEBUG #7862 - [New Request] POST /index.php/wp-json/wc/v3/wc_paypal/login_link
+2026-04-29T20:55:00+00:00 INFO #7862 - Generating onboarding URL for: production-advanced_vaulting-express_checkout-
+2026-04-29T20:55:01+00:00 DEBUG #7862 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"https:\/\/royalslux.com\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1hZHZhbmNlZF92YXVsdGluZy1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiIwOWI1MjNmOTQxMGU0Njg0NGM5NGI2ZWQ0NDFkMmZjMSJ9","return_url_description":"Return to your shop.","show_add_credit_card":false},"products":["PPCP","ADVANCED_VAULTING"],"capabilities":["PAYPAL_WALLET_VAULTING_ADVANCED"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: 976ed339ad0d5
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+2026-04-29T20:55:03+00:00 DEBUG #4272 - [New Request] POST /index.php/wp-json/wc/v3/wc_paypal/login_link
+2026-04-29T20:55:03+00:00 DEBUG #4272 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2026-04-29T20:55:03+00:00 INFO #4272 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2026-04-29T20:55:03+00:00 DEBUG #1691 - [New Request] POST /index.php/wp-json/wc/v3/wc_paypal/login_link
+2026-04-29T20:55:03+00:00 DEBUG #1691 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2026-04-29T20:55:03+00:00 INFO #1691 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2026-04-29T21:01:14+00:00 DEBUG #5782 - [New Request] POST /index.php/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2026-04-29T21:01:14+00:00 INFO #5782 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAAFuliMGgKrxViG9MzGQRb0cwdSxYeMv-m9ntqsPPptgTpdH67yvX3R8O298XMHCHu7yFMrxhbsWaibfY","auth_code":"C21AANyjv-rhgehxy_X1qyT1wUUauurQkHHk3NmZNsMXcPpCX_aF_LLlB7eAlpbAK-tVSxhv4QYH2yCRJamsGUFYd6xp_KXWg","use_sandbox":false}
+2026-04-29T21:08:20+00:00 DEBUG #5489 - [New Request] POST /index.php/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2026-04-29T21:08:20+00:00 INFO #5489 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAAFuliMGgKrxViG9MzGQRb0cwdSxYeMv-m9ntqsPPptgTpdH67yvX3R8O298XMHCHu7yFMrxhbsWaibfY","auth_code":"C21AANyjv-rhgehxy_X1qyT1wUUauurQkHHk3NmZNsMXcPpCX_aF_LLlB7eAlpbAK-tVSxhv4QYH2yCRJamsGUFYd6xp_KXWg","use_sandbox":false}
+2026-04-29T21:08:36+00:00 DEBUG #8082 - [New Request] GET /wp-admin/admin.php
+2026-04-29T21:08:36+00:00 DEBUG #8082 - Validating onboarding ppcpToken: ey...ZjMSJ9
+2026-04-29T21:08:36+00:00 INFO #8082 - Validated onboarding ppcpToken: ey...ZjMSJ9
+2026-04-29T21:08:36+00:00 INFO #8082 - Extracting connection data from request...
+2026-04-29T21:08:36+00:00 INFO #8082 - Found OAuth merchant data in request CONTEXT: {"merchant_id":"EJH7XNGH6L7JG","merchant_email":"sales@padmait.com","seller_type":"business"}
+2026-04-29T21:08:36+00:00 INFO #8082 - Attempting OAuth login to PayPal... CONTEXT: {"sandbox":false,"shared_id":"BAAFuliMGgKrxViG9MzGQRb0cwdSxYeMv-m9ntqsPPptgTpdH67yvX3R8O298XMHCHu7yFMrxhbsWaibfY"}
+2026-04-29T21:08:36+00:00 DEBUG #8082 - POST https://api-m.paypal.com/v1/oauth2/token/
+Response Debug ID: ab9984ea4ca00
+Response: Array
+(
+    [code] => 401
+    [message] => Unauthorized
+)
+
+Response Body: {"error":"invalid_authz_code","error_description":"Authorization code has expired"}
+2026-04-29T21:08:36+00:00 WARNING #8082 - No token found. CONTEXT: {"args":{"method":"POST","headers":{"Authorization":"Basic QkFBRnVsaU1HZ0tyeFZpRzlNekdRUmIwY3dkU3hZZU12LW05bnRxc1BQcHRnVHBkSDY3eXZYM1I4TzI5OFhNSENIdTd5Rk1yeGhic1dhaWJmWTo="},"body":{"grant_type":"authorization_code","code":"C21AANyjv-rhgehxy_X1qyT1wUUauurQkHHk3NmZNsMXcPpCX_aF_LLlB7eAlpbAK-tVSxhv4QYH2yCRJamsGUFYd6xp_KXWg","code_verifier":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}},"response":{"headers":{},"body":"{"error":"invalid_authz_code","error_description":"Authorization code has expired"}","response":{"code":401,"message":"Unauthorized"},"cookies":[{"name":"l7_az","value":"ccg01.phx","expires":1777498716,"path":"/","domain":"paypal.com","port":null,"host_only":false}],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-04-29T21:08:36+00:00 ERROR #8082 - Failed to complete authentication: No token found.
+2026-04-29T21:09:09+00:00 DEBUG #1928 - [New Request] POST /index.php/wp-json/wc/v3/wc_paypal/login_link
+2026-04-29T21:09:09+00:00 INFO #1928 - Generating onboarding URL for: production-advanced_vaulting-express_checkout-
+2026-04-29T21:09:10+00:00 DEBUG #1928 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"https:\/\/royalslux.com\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1hZHZhbmNlZF92YXVsdGluZy1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiJkZGNmYTAxYjA2MGY0MjE0YWI1YzNlNjRlYTA2N2NmMCJ9","return_url_description":"Return to your shop.","show_add_credit_card":false},"products":["PPCP","ADVANCED_VAULTING"],"capabilities":["PAYPAL_WALLET_VAULTING_ADVANCED"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: ee188219a5f00
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+2026-04-29T21:09:34+00:00 DEBUG #4441 - [New Request] POST /index.php/wp-json/wc/v3/wc_paypal/login_link
+2026-04-29T21:09:34+00:00 DEBUG #4441 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2026-04-29T21:09:34+00:00 INFO #4441 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2026-04-29T21:09:36+00:00 DEBUG #3883 - [New Request] POST /index.php/wp-json/wc/v3/wc_paypal/login_link
+2026-04-29T21:09:36+00:00 DEBUG #1398 - [New Request] POST /index.php/wp-json/wc/v3/wc_paypal/login_link
+2026-04-29T21:09:36+00:00 DEBUG #3883 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2026-04-29T21:09:36+00:00 DEBUG #1398 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2026-04-29T21:09:36+00:00 INFO #3883 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2026-04-29T21:09:36+00:00 INFO #1398 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-

@@ -1,0 +1,181 @@
+2026-04-29T20:21:52+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-04-29T20:21:52+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-04-29T20:21:52+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T20:21:52+00:00 NOTICE Unable to detect valid feed configuration: No catalog ID
+2026-04-29T20:21:52+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-04-29T20:21:52+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(226): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id()
+#2 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(107): WooCommerce\Facebook\ProductSets\ProductSetSync->sync_all_wc_product_categories()
+#3 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->sync_all_product_sets()
+#4 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/royalslux.com/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/royalslux.com/public_html/wp-content/plugins/woocommerce/packages/action-scheduler/classes/actions/ActionScheduler_Action.php(86): do_action_ref_array()
+#7 /home/royalslux.com/public_html/wp-content/plugins/woocommerce/packages/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php(103): ActionScheduler_Action->execute()
+#8 /home/royalslux.com/public_html/wp-content/plugins/woocommerce/packages/action-scheduler/classes/ActionScheduler_QueueRunner.php(188): ActionScheduler_Abstract_QueueRunner->process_action()
+#9 /home/royalslux.com/public_html/wp-content/plugins/woocommerce/packages/action-scheduler/classes/ActionScheduler_QueueRunner.php(158): ActionScheduler_QueueRunner->do_batch()
+#10 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): ActionScheduler_QueueRunner->run()
+#11 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#12 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#13 /home/royalslux.com/public_html/wp-content/plugins/woocommerce/packages/action-scheduler/classes/ActionScheduler_AsyncRequest_QueueRunner.php(48): do_action()
+#14 /home/royalslux.com/public_html/wp-content/plugins/woocommerce/includes/libraries/wp-async-request.php(147): ActionScheduler_AsyncRequest_QueueRunner->handle()
+#15 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): WP_Async_Request->maybe_handle()
+#16 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#17 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#18 /home/royalslux.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#19 {main}
+2026-04-29T20:21:52+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T20:26:50+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T20:32:40+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T20:37:02+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T20:42:57+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T20:48:22+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T21:12:25+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-04-29T21:12:25+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id()
+#2 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback()
+#3 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#5 /home/royalslux.com/public_html/wp-includes/taxonomy.php(2697): do_action()
+#6 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(512): wp_insert_term()
+#7 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(113): WP_Import->process_terms()
+#8 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(239): WP_Import->import()
+#9 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(141): Radium_Theme_Importer->set_demo_data()
+#10 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(90): Radium_Theme_Importer->process_imports()
+#11 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/init-installer.php(99): Radium_Theme_Importer->__construct()
+#12 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/extension_wbc_importer.php(260): Radium_Theme_Demo_Data_Importer->__construct()
+#13 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): ReduxFramework_extension_wbc_importer->ajax_importer()
+#14 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#15 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#16 /home/royalslux.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#17 {main}
+2026-04-29T21:12:25+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-04-29T21:12:25+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id()
+#2 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback()
+#3 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#5 /home/royalslux.com/public_html/wp-includes/taxonomy.php(2697): do_action()
+#6 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(512): wp_insert_term()
+#7 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(113): WP_Import->process_terms()
+#8 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(239): WP_Import->import()
+#9 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(141): Radium_Theme_Importer->set_demo_data()
+#10 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(90): Radium_Theme_Importer->process_imports()
+#11 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/init-installer.php(99): Radium_Theme_Importer->__construct()
+#12 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/extension_wbc_importer.php(260): Radium_Theme_Demo_Data_Importer->__construct()
+#13 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): ReduxFramework_extension_wbc_importer->ajax_importer()
+#14 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#15 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#16 /home/royalslux.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#17 {main}
+2026-04-29T21:12:25+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-04-29T21:12:25+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id()
+#2 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback()
+#3 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#5 /home/royalslux.com/public_html/wp-includes/taxonomy.php(2697): do_action()
+#6 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(512): wp_insert_term()
+#7 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(113): WP_Import->process_terms()
+#8 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(239): WP_Import->import()
+#9 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(141): Radium_Theme_Importer->set_demo_data()
+#10 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(90): Radium_Theme_Importer->process_imports()
+#11 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/init-installer.php(99): Radium_Theme_Importer->__construct()
+#12 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/extension_wbc_importer.php(260): Radium_Theme_Demo_Data_Importer->__construct()
+#13 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): ReduxFramework_extension_wbc_importer->ajax_importer()
+#14 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#15 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#16 /home/royalslux.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#17 {main}
+2026-04-29T21:12:25+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-04-29T21:12:25+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id()
+#2 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback()
+#3 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#5 /home/royalslux.com/public_html/wp-includes/taxonomy.php(2697): do_action()
+#6 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(512): wp_insert_term()
+#7 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(113): WP_Import->process_terms()
+#8 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(239): WP_Import->import()
+#9 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(141): Radium_Theme_Importer->set_demo_data()
+#10 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(90): Radium_Theme_Importer->process_imports()
+#11 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/init-installer.php(99): Radium_Theme_Importer->__construct()
+#12 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/extension_wbc_importer.php(260): Radium_Theme_Demo_Data_Importer->__construct()
+#13 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): ReduxFramework_extension_wbc_importer->ajax_importer()
+#14 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#15 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#16 /home/royalslux.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#17 {main}
+2026-04-29T21:12:25+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-04-29T21:12:25+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id()
+#2 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback()
+#3 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#5 /home/royalslux.com/public_html/wp-includes/taxonomy.php(2697): do_action()
+#6 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(512): wp_insert_term()
+#7 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(113): WP_Import->process_terms()
+#8 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(239): WP_Import->import()
+#9 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(141): Radium_Theme_Importer->set_demo_data()
+#10 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(90): Radium_Theme_Importer->process_imports()
+#11 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/init-installer.php(99): Radium_Theme_Importer->__construct()
+#12 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/extension_wbc_importer.php(260): Radium_Theme_Demo_Data_Importer->__construct()
+#13 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): ReduxFramework_extension_wbc_importer->ajax_importer()
+#14 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#15 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#16 /home/royalslux.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#17 {main}
+2026-04-29T21:12:25+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-04-29T21:12:25+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id()
+#2 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback()
+#3 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#5 /home/royalslux.com/public_html/wp-includes/taxonomy.php(2697): do_action()
+#6 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(512): wp_insert_term()
+#7 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(113): WP_Import->process_terms()
+#8 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(239): WP_Import->import()
+#9 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(141): Radium_Theme_Importer->set_demo_data()
+#10 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(90): Radium_Theme_Importer->process_imports()
+#11 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/init-installer.php(99): Radium_Theme_Importer->__construct()
+#12 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/extension_wbc_importer.php(260): Radium_Theme_Demo_Data_Importer->__construct()
+#13 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): ReduxFramework_extension_wbc_importer->ajax_importer()
+#14 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#15 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#16 /home/royalslux.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#17 {main}
+2026-04-29T21:12:25+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-04-29T21:12:25+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /home/royalslux.com/public_html/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id()
+#2 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback()
+#3 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#5 /home/royalslux.com/public_html/wp-includes/taxonomy.php(2697): do_action()
+#6 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(512): wp_insert_term()
+#7 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/wordpress-importer.php(113): WP_Import->process_terms()
+#8 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(239): WP_Import->import()
+#9 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(141): Radium_Theme_Importer->set_demo_data()
+#10 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/importer/radium-importer.php(90): Radium_Theme_Importer->process_imports()
+#11 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/inc/init-installer.php(99): Radium_Theme_Importer->__construct()
+#12 /home/royalslux.com/public_html/wp-content/plugins/wpbingo/lib/extensions/wbc_importer/extension_wbc_importer.php(260): Radium_Theme_Demo_Data_Importer->__construct()
+#13 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(341): ReduxFramework_extension_wbc_importer->ajax_importer()
+#14 /home/royalslux.com/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#15 /home/royalslux.com/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#16 /home/royalslux.com/public_html/wp-admin/admin-ajax.php(192): do_action()
+#17 {main}
+2026-04-29T21:21:57+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-04-29T21:21:57+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-04-29T21:21:57+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T21:21:57+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T22:22:36+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-04-29T22:22:36+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-04-29T22:22:36+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T22:22:36+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T22:33:37+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job d0d5b1d11e0b06baaefc90ed3e7ea0a9: Cannot create the API instance because the access token is missing.
+2026-04-29T23:23:33+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-04-29T23:23:33+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-04-29T23:23:33+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T23:23:33+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T23:27:35+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T23:33:36+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T23:37:38+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-04-29T23:42:25+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []

@@ -1,0 +1,10 @@
+.btn-default{
+    border: 1px solid $btn-default-border;
+}
+.btn-primary{
+    border: 1px solid $btn-primary-border;
+}
+.btn-default, .btn-primary{
+    position: relative;
+    z-index: 0;
+}

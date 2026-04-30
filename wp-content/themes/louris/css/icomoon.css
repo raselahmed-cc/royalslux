@@ -1,0 +1,63 @@
+@font-face{
+  font-family:icomoon;
+  src:url(../fonts/icomoon.eot?fzv6fp);
+  src:url(../fonts/icomoon.eot?fzv6fp#iefix) format("embedded-opentype"),url(../fonts/icomoon.ttf?fzv6fp) format("truetype"),url(../fonts/icomoon.woff?fzv6fp) format("woff"),url(../fonts/icomoon.svg?fzv6fp#icomoon) format("svg");
+  font-weight:400;
+  font-style:normal;
+  font-display:block;
+}
+
+[class*=" icon-"],[class^=icon-]{
+  font-family:icomoon;
+  speak:none;
+  font-style:normal;
+  font-weight:400;
+  font-variant:normal;
+  text-transform:none;
+  line-height:1;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.icon-hilfiger:before{
+  content:"\e909";
+}
+.icon-women:before{
+  content:"\e90a";
+}
+.icon-men:before{
+  content:"\e90b";
+}
+.icon-maserati:before{
+  content:"\e90c";
+}
+.icon-wellington:before{
+  content:"\e90d";
+}
+.icon-arrow-left:before{
+  content:"\e908";
+}
+.icon-arrow-right:before{
+  content:"\e905";
+}
+.icon-wishlist:before{
+  content:"\e907";
+}
+.icon-compare:before{
+  content:"\e900";
+}
+.icon-cart:before{
+  content:"\e901";
+}
+.icon-heart:before{
+  content:"\e902";
+}
+.icon-login:before{
+  content:"\e903";
+}
+.icon-search:before{
+  content:"\e904";
+}
+.icon-play:before{
+  content:"\e906";
+}

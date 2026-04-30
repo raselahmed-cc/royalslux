@@ -1,0 +1,2146 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2025-07-08 16:21+0700\n"
+"PO-Revision-Date: 2025-07-08 16:21+0700\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: elementor-template/bwp-filter-homepage/carousel.php:143
+msgid "Latest products"
+msgstr ""
+
+#: elementor-template/bwp-filter-homepage/carousel.php:144
+msgid "Best sellers"
+msgstr ""
+
+#: elementor-template/bwp-filter-homepage/carousel.php:145
+msgid "Featured products"
+msgstr ""
+
+#: elementor-template/bwp-filter-homepage/carousel.php:146
+msgid "Top rating"
+msgstr ""
+
+#: elementor-template/bwp-filter-homepage/grid.php:121
+#: elementor-template/bwp-filter-homepage/loadmore.php:133
+msgid "Latest Products"
+msgstr ""
+
+#: elementor-template/bwp-filter-homepage/grid.php:124
+#: elementor-template/bwp-filter-homepage/loadmore.php:136
+msgid "Best Sellers"
+msgstr ""
+
+#: elementor-template/bwp-filter-homepage/grid.php:127
+#: elementor-template/bwp-filter-homepage/loadmore.php:139
+msgid "Featured Products"
+msgstr ""
+
+#: elementor-template/bwp-filter-homepage/grid.php:130
+#: elementor-template/bwp-filter-homepage/loadmore.php:142
+msgid "Top Rating"
+msgstr ""
+
+#: elementor.php:61
+msgid "Wpbingo"
+msgstr ""
+
+#: elementor/bwp-brand.php:19
+msgid "Wpbingo Brand"
+msgstr ""
+
+#: elementor/bwp-brand.php:55
+msgid "Brand"
+msgstr ""
+
+#: elementor/bwp-brand.php:62
+msgid "Brands"
+msgstr ""
+
+#: elementor/bwp-brand.php:72 elementor/bwp-brand.php:673
+#: elementor/bwp-countdown-product.php:117
+#: elementor/bwp-countdown-product.php:733 elementor/bwp-coupon-code.php:124
+#: elementor/bwp-filter-homepage.php:96 elementor/bwp-filter-homepage.php:775
+#: elementor/bwp-image-banner.php:233 elementor/bwp-image-grid.php:218
+#: elementor/bwp-info-box.php:481 elementor/bwp-info-box.php:1136
+#: elementor/bwp-instagram.php:125 elementor/bwp-instagram.php:726
+#: elementor/bwp-product-categories.php:116
+#: elementor/bwp-product-categories.php:751 elementor/bwp-product-list.php:123
+#: elementor/bwp-product-list.php:740 elementor/bwp-recent-post.php:241
+#: elementor/bwp-recent-post.php:876 elementor/bwp-team-member.php:254
+#: elementor/bwp-team-member.php:870 elementor/bwp-testimonial.php:194
+#: elementor/bwp-testimonial.php:830 elementor/bwp_lookbook.php:346
+msgid "Layout"
+msgstr ""
+
+#: elementor/bwp-brand.php:76 elementor/bwp-countdown-product.php:121
+#: elementor/bwp-filter-homepage.php:100 elementor/bwp-info-box.php:485
+#: elementor/bwp-instagram.php:129 elementor/bwp-product-categories.php:120
+#: elementor/bwp-product-list.php:127 elementor/bwp-recent-post.php:245
+#: elementor/bwp-team-member.php:258
+msgid "Grid"
+msgstr ""
+
+#: elementor/bwp-brand.php:77 elementor/bwp-countdown-product.php:122
+#: elementor/bwp-filter-homepage.php:101 elementor/bwp-info-box.php:486
+#: elementor/bwp-instagram.php:130 elementor/bwp-product-categories.php:121
+#: elementor/bwp-product-list.php:128 elementor/bwp-recent-post.php:246
+#: elementor/bwp-team-member.php:259 elementor/bwp-testimonial.php:199
+msgid "Carousel"
+msgstr ""
+
+#: elementor/bwp-brand.php:680 elementor/bwp-info-box.php:2390
+msgid "Horizontal Alignment"
+msgstr ""
+
+#: elementor/bwp-brand.php:772 elementor/bwp-image-banner.php:315
+#: elementor/bwp-image-grid.php:295 elementor/bwp-info-box.php:1530
+#: elementor/bwp-instagram.php:53 elementor/bwp-instagram.php:792
+#: elementor/bwp-justified-gallery.php:334
+#: elementor/bwp-lookbook-products.php:174
+#: elementor/bwp-product-categories.php:849 elementor/bwp-recent-post.php:1044
+#: elementor/bwp-team-member.php:968 elementor/bwp-testimonial.php:934
+msgid "Image"
+msgstr ""
+
+#: elementor/bwp-brand.php:779
+msgid "Min Height"
+msgstr ""
+
+#: elementor/bwp-brand.php:803 elementor/bwp-button.php:411
+#: elementor/bwp-countdown-product.php:914 elementor/bwp-countdown.php:645
+#: elementor/bwp-countdown.php:740 elementor/bwp-countdown.php:889
+#: elementor/bwp-countdown.php:960 elementor/bwp-countdown.php:1087
+#: elementor/bwp-countdown.php:1233 elementor/bwp-countdown.php:1304
+#: elementor/bwp-countdown.php:1431 elementor/bwp-countdown.php:1577
+#: elementor/bwp-countdown.php:1648 elementor/bwp-countdown.php:1775
+#: elementor/bwp-countdown.php:1921 elementor/bwp-countdown.php:1992
+#: elementor/bwp-countdown.php:2119 elementor/bwp-countdown.php:2265
+#: elementor/bwp-countdown.php:2336 elementor/bwp-countdown.php:2463
+#: elementor/bwp-countdown.php:2609 elementor/bwp-countdown.php:2680
+#: elementor/bwp-countdown.php:2807 elementor/bwp-countdown.php:2953
+#: elementor/bwp-countdown.php:3024 elementor/bwp-countdown.php:3151
+#: elementor/bwp-coupon-code.php:167 elementor/bwp-filter-homepage.php:1114
+#: elementor/bwp-filter-homepage.php:1261 elementor/bwp-image-banner.php:1102
+#: elementor/bwp-image-grid.php:336 elementor/bwp-image-grid.php:525
+#: elementor/bwp-info-box.php:2308 elementor/bwp-info-box.php:2446
+#: elementor/bwp-justified-gallery.php:342
+#: elementor/bwp-justified-gallery.php:614
+#: elementor/bwp-lookbook-products.php:215
+#: elementor/bwp-product-categories.php:1349 elementor/bwp-product-list.php:886
+#: elementor/bwp-recent-post.php:1381 elementor/bwp-recent-post.php:1659
+#: elementor/bwp-recent-post.php:2196 elementor/bwp-team-member.php:1305
+#: elementor/bwp-testimonial.php:1473 elementor/bwp-video-popup.php:144
+msgid "Border Radius"
+msgstr ""
+
+#: elementor/bwp-brand.php:815 elementor/bwp-button.php:443
+#: elementor/bwp-countdown-product.php:903
+#: elementor/bwp-countdown-product.php:1055 elementor/bwp-coupon-code.php:191
+#: elementor/bwp-filter-homepage.php:1126
+#: elementor/bwp-filter-homepage.php:1250
+#: elementor/bwp-filter-homepage.php:1482 elementor/bwp-image-banner.php:653
+#: elementor/bwp-image-banner.php:771 elementor/bwp-image-banner.php:852
+#: elementor/bwp-image-banner.php:1134 elementor/bwp-image-banner.php:1183
+#: elementor/bwp-image-grid.php:323 elementor/bwp-image-grid.php:493
+#: elementor/bwp-info-box.php:1304 elementor/bwp-info-box.php:1880
+#: elementor/bwp-info-box.php:1951 elementor/bwp-info-box.php:2022
+#: elementor/bwp-info-box.php:2319 elementor/bwp-info-box.php:2435
+#: elementor/bwp-justified-gallery.php:495
+#: elementor/bwp-justified-gallery.php:582
+#: elementor/bwp-lookbook-products.php:287
+#: elementor/bwp-lookbook-products.php:405
+#: elementor/bwp-lookbook-products.php:523
+#: elementor/bwp-product-categories.php:1109
+#: elementor/bwp-product-categories.php:1254
+#: elementor/bwp-product-categories.php:1361 elementor/bwp-product-list.php:875
+#: elementor/bwp-product-list.php:1107 elementor/bwp-recent-post.php:1393
+#: elementor/bwp-recent-post.php:1670 elementor/bwp-recent-post.php:1957
+#: elementor/bwp-recent-post.php:2228 elementor/bwp-team-member.php:1253
+#: elementor/bwp-team-member.php:1294 elementor/bwp-testimonial.php:1279
+#: elementor/bwp-testimonial.php:1350 elementor/bwp-testimonial.php:1421
+#: elementor/bwp-testimonial.php:1462 elementor/bwp-video-popup.php:156
+msgid "Padding"
+msgstr ""
+
+#: elementor/bwp-brand.php:828 elementor/bwp-button.php:232
+#: elementor/bwp-coupon-code.php:205 elementor/bwp-filter-homepage.php:984
+#: elementor/bwp-google-maps.php:125 elementor/bwp-image-banner.php:922
+#: elementor/bwp-image-grid.php:355 elementor/bwp-image-grid.php:589
+#: elementor/bwp-info-box.php:2079 elementor/bwp-justified-gallery.php:372
+#: elementor/bwp-justified-gallery.php:678
+#: elementor/bwp-product-categories.php:1154 elementor/bwp-recent-post.php:1471
+#: elementor/bwp-recent-post.php:1551 elementor/bwp-recent-post.php:1697
+#: elementor/bwp-recent-post.php:2017 elementor/bwp-team-member.php:191
+#: elementor/bwp-testimonial.php:131 elementor/bwp-video-popup.php:169
+msgid "Normal"
+msgstr ""
+
+#: elementor/bwp-brand.php:835 elementor/bwp-brand.php:869
+#: elementor/bwp-image-grid.php:362 elementor/bwp-image-grid.php:396
+#: elementor/bwp-justified-gallery.php:379
+#: elementor/bwp-justified-gallery.php:413
+msgid "Opacity"
+msgstr ""
+
+#: elementor/bwp-brand.php:862 elementor/bwp-button.php:278
+#: elementor/bwp-coupon-code.php:238 elementor/bwp-filter-homepage.php:1015
+#: elementor/bwp-google-maps.php:141 elementor/bwp-image-banner.php:968
+#: elementor/bwp-image-grid.php:389 elementor/bwp-image-grid.php:621
+#: elementor/bwp-info-box.php:2125 elementor/bwp-justified-gallery.php:406
+#: elementor/bwp-justified-gallery.php:710
+#: elementor/bwp-product-categories.php:1196 elementor/bwp-recent-post.php:1492
+#: elementor/bwp-recent-post.php:1587 elementor/bwp-recent-post.php:1719
+#: elementor/bwp-recent-post.php:2063 elementor/bwp-team-member.php:207
+#: elementor/bwp-testimonial.php:147 elementor/bwp-video-popup.php:211
+msgid "Hover"
+msgstr ""
+
+#: elementor/bwp-brand.php:895 elementor/bwp-google-maps.php:156
+#: elementor/bwp-image-grid.php:422 elementor/bwp-justified-gallery.php:439
+msgid "Transition Duration"
+msgstr ""
+
+#: elementor/bwp-brand.php:912 elementor/bwp-button.php:397
+#: elementor/bwp-image-banner.php:1088 elementor/bwp-image-grid.php:439
+#: elementor/bwp-info-box.php:2244 elementor/bwp-justified-gallery.php:456
+#: elementor/bwp-recent-post.php:2182
+msgid "Hover Animation"
+msgstr ""
+
+#: elementor/bwp-button.php:19
+msgid "Wpbingo Button"
+msgstr ""
+
+#: elementor/bwp-button.php:42 elementor/bwp-button.php:175
+#: elementor/bwp-image-banner.php:878 elementor/bwp-info-box.php:2048
+#: elementor/bwp-recent-post.php:1984 elementor/bwp-video-popup.php:63
+#: elementor/bwp-video-popup.php:78
+msgid "Button"
+msgstr ""
+
+#: elementor/bwp-button.php:204 elementor/bwp-image-banner.php:888
+#: elementor/bwp-info-box.php:2257 elementor/bwp-product-categories.php:1265
+msgid "Min Width"
+msgstr ""
+
+#: elementor/bwp-button.php:239 elementor/bwp-button.php:285
+#: elementor/bwp-coupon-code.php:212 elementor/bwp-coupon-code.php:244
+#: elementor/bwp-image-banner.php:929 elementor/bwp-image-banner.php:975
+#: elementor/bwp-image-grid.php:596 elementor/bwp-image-grid.php:628
+#: elementor/bwp-image-grid.php:673 elementor/bwp-info-box.php:2086
+#: elementor/bwp-info-box.php:2132 elementor/bwp-justified-gallery.php:507
+#: elementor/bwp-justified-gallery.php:685
+#: elementor/bwp-justified-gallery.php:717
+#: elementor/bwp-justified-gallery.php:762 elementor/bwp-recent-post.php:2024
+#: elementor/bwp-recent-post.php:2070
+msgid "Text Color"
+msgstr ""
+
+#: elementor/bwp-button.php:330 elementor/bwp-image-banner.php:457
+#: elementor/bwp-image-banner.php:1020 elementor/bwp-info-box.php:1708
+#: elementor/bwp-info-box.php:2177 elementor/bwp-instagram.php:934
+#: elementor/bwp-product-categories.php:1027 elementor/bwp-recent-post.php:1238
+#: elementor/bwp-recent-post.php:2115
+msgid "Style"
+msgstr ""
+
+#: elementor/bwp-button.php:334 elementor/bwp-image-banner.php:461
+#: elementor/bwp-image-banner.php:1024 elementor/bwp-info-box.php:1712
+#: elementor/bwp-info-box.php:2181 elementor/bwp-instagram.php:938
+#: elementor/bwp-product-categories.php:1031 elementor/bwp-recent-post.php:1242
+#: elementor/bwp-recent-post.php:2119
+msgid "Effect"
+msgstr ""
+
+#: elementor/bwp-button.php:335 elementor/bwp-coupon-code.php:279
+#: elementor/bwp-image-banner.php:462 elementor/bwp-image-banner.php:1025
+#: elementor/bwp-info-box.php:1713 elementor/bwp-info-box.php:2182
+#: elementor/bwp-instagram.php:939 elementor/bwp-product-categories.php:1032
+#: elementor/bwp-recent-post.php:1243 elementor/bwp-recent-post.php:2120
+msgid "Animation"
+msgstr ""
+
+#: elementor/bwp-button.php:342 elementor/bwp-image-banner.php:469
+#: elementor/bwp-image-banner.php:1032 elementor/bwp-info-box.php:1720
+#: elementor/bwp-info-box.php:2189 elementor/bwp-instagram.php:946
+#: elementor/bwp-product-categories.php:1039 elementor/bwp-recent-post.php:1250
+#: elementor/bwp-recent-post.php:2127 function.php:57
+msgid "None"
+msgstr ""
+
+#: elementor/bwp-button.php:343 elementor/bwp-image-banner.php:1033
+#: elementor/bwp-info-box.php:2190 elementor/bwp-recent-post.php:2128
+msgid "Swipe"
+msgstr ""
+
+#: elementor/bwp-button.php:344 elementor/bwp-image-banner.php:1034
+#: elementor/bwp-info-box.php:2191 elementor/bwp-recent-post.php:2129
+msgid "Diagonal Swipe"
+msgstr ""
+
+#: elementor/bwp-button.php:345 elementor/bwp-image-banner.php:1035
+#: elementor/bwp-info-box.php:2192 elementor/bwp-recent-post.php:2130
+msgid "Double Swipe"
+msgstr ""
+
+#: elementor/bwp-button.php:346 elementor/bwp-image-banner.php:1036
+#: elementor/bwp-info-box.php:2193 elementor/bwp-recent-post.php:2131
+msgid "Alternate"
+msgstr ""
+
+#: elementor/bwp-button.php:347 elementor/bwp-image-banner.php:1037
+#: elementor/bwp-info-box.php:2194 elementor/bwp-recent-post.php:2132
+msgid "Smoosh"
+msgstr ""
+
+#: elementor/bwp-button.php:348 elementor/bwp-image-banner.php:1038
+#: elementor/bwp-info-box.php:2195 elementor/bwp-recent-post.php:2133
+msgid "Collision"
+msgstr ""
+
+#: elementor/bwp-button.php:349 elementor/bwp-image-banner.php:1039
+#: elementor/bwp-info-box.php:2196 elementor/bwp-recent-post.php:2134
+msgid "Position Aware"
+msgstr ""
+
+#: elementor/bwp-button.php:350 elementor/bwp-image-banner.php:1040
+#: elementor/bwp-info-box.php:2197 elementor/bwp-recent-post.php:2135
+msgid "Shadow"
+msgstr ""
+
+#: elementor/bwp-button.php:356 elementor/bwp-image-banner.php:481
+#: elementor/bwp-image-banner.php:1047 elementor/bwp-info-box.php:1732
+#: elementor/bwp-info-box.php:2203 elementor/bwp-instagram.php:958
+#: elementor/bwp-product-categories.php:1051 elementor/bwp-recent-post.php:1262
+#: elementor/bwp-recent-post.php:2141
+msgid "Hover Effect"
+msgstr ""
+
+#: elementor/bwp-button.php:431 elementor/bwp-countdown-product.php:860
+#: elementor/bwp-countdown-product.php:1043 elementor/bwp-coupon-code.php:179
+#: elementor/bwp-filter-homepage.php:1470 elementor/bwp-image-banner.php:515
+#: elementor/bwp-image-banner.php:641 elementor/bwp-image-banner.php:759
+#: elementor/bwp-image-banner.php:840 elementor/bwp-image-banner.php:1122
+#: elementor/bwp-image-banner.php:1171 elementor/bwp-image-grid.php:472
+#: elementor/bwp-info-box.php:1502 elementor/bwp-info-box.php:1766
+#: elementor/bwp-info-box.php:1869 elementor/bwp-info-box.php:1940
+#: elementor/bwp-info-box.php:2011 elementor/bwp-info-box.php:2424
+#: elementor/bwp-justified-gallery.php:561
+#: elementor/bwp-lookbook-products.php:393
+#: elementor/bwp-lookbook-products.php:511
+#: elementor/bwp-product-categories.php:1098
+#: elementor/bwp-product-categories.php:1243
+#: elementor/bwp-product-categories.php:1373 elementor/bwp-product-list.php:832
+#: elementor/bwp-product-list.php:1095 elementor/bwp-recent-post.php:1296
+#: elementor/bwp-recent-post.php:1405 elementor/bwp-recent-post.php:1524
+#: elementor/bwp-recent-post.php:2216 elementor/bwp-team-member.php:1069
+#: elementor/bwp-team-member.php:1137 elementor/bwp-team-member.php:1182
+#: elementor/bwp-team-member.php:1242 elementor/bwp-team-member.php:1283
+#: elementor/bwp-testimonial.php:1035 elementor/bwp-testimonial.php:1120
+#: elementor/bwp-testimonial.php:1165 elementor/bwp-testimonial.php:1210
+#: elementor/bwp-testimonial.php:1268 elementor/bwp-testimonial.php:1339
+#: elementor/bwp-testimonial.php:1410 elementor/bwp-testimonial.php:1451
+msgid "Margin"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:16
+msgid "Wpbingo Countdown Product"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:47 elementor/bwp-filter-homepage.php:48
+#: elementor/bwp-product-list.php:45 elementor/bwp-recent-post.php:55
+msgid "All Categories"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:54
+msgid "Countdown Product"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:61 elementor/bwp-filter-homepage.php:157
+msgid "Select Categories"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:71
+#: elementor/bwp-countdown-product.php:74 elementor/bwp-filter-homepage.php:71
+#: elementor/bwp-filter-homepage.php:74 elementor/bwp-product-list.php:59
+#: elementor/bwp-product-list.php:62
+msgid "Number Of Products"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:80 elementor/bwp-product-list.php:86
+msgid "Order By"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:89 elementor/bwp-product-list.php:95
+msgid "Order"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:92 elementor/bwp-product-list.php:98
+msgid "Descending"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:93
+#: elementor/bwp-filter-homepage.php:1098 elementor/bwp-image-banner.php:1210
+#: elementor/bwp-justified-gallery.php:145
+#: elementor/bwp-justified-gallery.php:224
+#: elementor/bwp-product-categories.php:1388 elementor/bwp-product-list.php:99
+#: elementor/bwp-recent-post.php:1420 elementor/bwp-video-popup.php:263
+#: elementor/bwp_lookbook.php:246 elementor/bwp_lookbook.php:261
+#: elementor/bwp_lookbook.php:290 widgets/bwp_ajax_filter.php:290
+#: widgets/bwp_ajax_filter.php:305 widgets/bwp_ajax_filter.php:320
+#: widgets/bwp_ajax_filter.php:335 widgets/custom_menu.php:136
+msgid "No"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:101 elementor/bwp-filter-homepage.php:80
+#: elementor/bwp-product-list.php:107 elementor/bwp_lookbook.php:301
+msgid "Style content product"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:105 elementor/bwp-filter-homepage.php:84
+#: elementor/bwp-product-list.php:111 elementor/bwp_lookbook.php:305
+msgid "Icons On Hover"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:106 elementor/bwp-filter-homepage.php:85
+#: elementor/bwp-product-list.php:112 elementor/bwp_lookbook.php:306
+msgid "Quick View Button"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:107 elementor/bwp-filter-homepage.php:86
+#: elementor/bwp-product-list.php:113 elementor/bwp_lookbook.php:307
+msgid "Add to cart Button"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:108 elementor/bwp-filter-homepage.php:87
+#: elementor/bwp-product-list.php:114 elementor/bwp_lookbook.php:308
+msgid "Wishlists Icon"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:109 elementor/bwp-filter-homepage.php:88
+#: elementor/bwp-product-list.php:115 elementor/bwp_lookbook.php:309
+msgid "Quick Shop Light"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:110 elementor/bwp-filter-homepage.php:89
+#: elementor/bwp-product-list.php:116 elementor/bwp_lookbook.php:310
+msgid "Product Card"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:740 elementor/bwp-countdown.php:497
+#: elementor/bwp-coupon-code.php:67 elementor/bwp-filter-homepage.php:955
+#: elementor/bwp-filter-homepage.php:1283
+#: elementor/bwp-filter-homepage.php:2035 elementor/bwp-image-banner.php:286
+#: elementor/bwp-image-grid.php:559 elementor/bwp-info-box.php:1217
+#: elementor/bwp-justified-gallery.php:648
+#: elementor/bwp-lookbook-products.php:134
+#: elementor/bwp-product-categories.php:758 elementor/bwp-product-list.php:908
+#: elementor/bwp-product-list.php:1660 elementor/bwp-recent-post.php:947
+#: elementor/bwp-team-member.php:877 elementor/bwp-testimonial.php:837
+#: elementor/bwp_lookbook.php:317
+msgid "Alignment"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:744 elementor/bwp-countdown.php:501
+#: elementor/bwp-coupon-code.php:71 elementor/bwp-filter-homepage.php:959
+#: elementor/bwp-filter-homepage.php:1287
+#: elementor/bwp-filter-homepage.php:2039 elementor/bwp-image-banner.php:290
+#: elementor/bwp-image-grid.php:564 elementor/bwp-justified-gallery.php:653
+#: elementor/bwp-lookbook-products.php:138 elementor/bwp-marquee-text.php:198
+#: elementor/bwp-product-categories.php:762 elementor/bwp-product-list.php:912
+#: elementor/bwp-product-list.php:1664 elementor/bwp_lookbook.php:321
+msgid "Left"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:748 elementor/bwp-countdown.php:505
+#: elementor/bwp-coupon-code.php:75 elementor/bwp-filter-homepage.php:963
+#: elementor/bwp-filter-homepage.php:1291
+#: elementor/bwp-filter-homepage.php:2043 elementor/bwp-image-banner.php:294
+#: elementor/bwp-image-grid.php:568 elementor/bwp-justified-gallery.php:657
+#: elementor/bwp-lookbook-products.php:142
+#: elementor/bwp-product-categories.php:766 elementor/bwp-product-list.php:916
+#: elementor/bwp-product-list.php:1668 elementor/bwp-recent-post.php:1774
+#: elementor/bwp-video-popup.php:306 elementor/bwp_lookbook.php:325
+msgid "Center"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:752 elementor/bwp-countdown.php:509
+#: elementor/bwp-coupon-code.php:79 elementor/bwp-filter-homepage.php:967
+#: elementor/bwp-filter-homepage.php:1295
+#: elementor/bwp-filter-homepage.php:2047 elementor/bwp-image-banner.php:298
+#: elementor/bwp-image-grid.php:572 elementor/bwp-justified-gallery.php:661
+#: elementor/bwp-lookbook-products.php:146 elementor/bwp-marquee-text.php:199
+#: elementor/bwp-product-categories.php:770 elementor/bwp-product-list.php:920
+#: elementor/bwp-product-list.php:1672 elementor/bwp_lookbook.php:329
+msgid "Right"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:834
+#: elementor/bwp-filter-homepage.php:1176 elementor/bwp-product-list.php:806
+msgid "Products Image"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:875
+#: elementor/bwp-filter-homepage.php:1222 elementor/bwp-product-list.php:847
+msgid "Products Item"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:882
+#: elementor/bwp-countdown-product.php:1078
+#: elementor/bwp-filter-homepage.php:1229 elementor/bwp-image-banner.php:1194
+#: elementor/bwp-image-grid.php:608 elementor/bwp-image-grid.php:639
+#: elementor/bwp-image-grid.php:684 elementor/bwp-justified-gallery.php:354
+#: elementor/bwp-justified-gallery.php:518
+#: elementor/bwp-justified-gallery.php:697
+#: elementor/bwp-justified-gallery.php:728
+#: elementor/bwp-justified-gallery.php:773 elementor/bwp-product-list.php:854
+msgid "Background Color"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:929
+#: elementor/bwp-filter-homepage.php:1276 elementor/bwp-product-list.php:901
+msgid "Products Info"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:936
+#: elementor/bwp-filter-homepage.php:1363 elementor/bwp-product-list.php:988
+msgid "Products Name"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:944
+#: elementor/bwp-countdown-product.php:991
+#: elementor/bwp-countdown-product.php:1110
+#: elementor/bwp-countdown-product.php:1144 elementor/bwp-countdown.php:816
+#: elementor/bwp-filter-homepage.php:990 elementor/bwp-filter-homepage.php:1324
+#: elementor/bwp-filter-homepage.php:1371
+#: elementor/bwp-filter-homepage.php:1418 elementor/bwp-image-banner.php:678
+#: elementor/bwp-image-banner.php:796 elementor/bwp-info-box.php:1333
+#: elementor/bwp-info-box.php:1368 elementor/bwp-info-box.php:1902
+#: elementor/bwp-info-box.php:1973 elementor/bwp-lookbook-products.php:430
+#: elementor/bwp-marquee-text.php:344 elementor/bwp-product-categories.php:1160
+#: elementor/bwp-product-categories.php:1292
+#: elementor/bwp-product-categories.php:1327 elementor/bwp-product-list.php:949
+#: elementor/bwp-product-list.php:996 elementor/bwp-product-list.php:1043
+#: elementor/bwp-recent-post.php:1557 elementor/bwp-recent-post.php:1593
+#: elementor/bwp-recent-post.php:1703 elementor/bwp-recent-post.php:1725
+#: elementor/bwp-team-member.php:1114 elementor/bwp-team-member.php:1159
+#: elementor/bwp-team-member.php:1204 elementor/bwp-testimonial.php:1142
+#: elementor/bwp-testimonial.php:1187 elementor/bwp-testimonial.php:1232
+#: elementor/bwp-testimonial.php:1301 elementor/bwp-testimonial.php:1372
+msgid "Color"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:967
+#: elementor/bwp-countdown-product.php:1027
+#: elementor/bwp-filter-homepage.php:922 elementor/bwp-filter-homepage.php:1347
+#: elementor/bwp-filter-homepage.php:1394
+#: elementor/bwp-filter-homepage.php:1454 elementor/bwp-icon-list.php:394
+#: elementor/bwp-image-grid.php:505 elementor/bwp-justified-gallery.php:594
+#: elementor/bwp-product-list.php:972 elementor/bwp-product-list.php:1019
+#: elementor/bwp-product-list.php:1079 elementor/bwp-recent-post.php:1635
+#: elementor/bwp-recent-post.php:1752 elementor/bwp-recent-post.php:1880
+#: elementor/bwp-recent-post.php:1933
+msgid "Spacing"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:983
+#: elementor/bwp-filter-homepage.php:1410 elementor/bwp-product-list.php:1035
+msgid "Products Price"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:1004
+#: elementor/bwp-filter-homepage.php:1431 elementor/bwp-product-list.php:1056
+msgid "Discount Color"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:1070
+msgid "Products Countdown"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:1101 elementor/bwp-countdown.php:923
+#: elementor/bwp-countdown.php:1267 elementor/bwp-countdown.php:1611
+#: elementor/bwp-countdown.php:1955 elementor/bwp-countdown.php:2299
+#: elementor/bwp-countdown.php:2643 elementor/bwp-countdown.php:2987
+msgid "Number"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:1135 elementor/bwp-countdown.php:1038
+#: elementor/bwp-countdown.php:1382 elementor/bwp-countdown.php:1726
+#: elementor/bwp-countdown.php:2070 elementor/bwp-countdown.php:2414
+#: elementor/bwp-countdown.php:2758 elementor/bwp-countdown.php:3102
+msgid "Label"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:1169
+msgid "Gap Content"
+msgstr ""
+
+#: elementor/bwp-countdown-product.php:1186
+msgid "Gap Number & Lable"
+msgstr ""
+
+#: elementor/bwp-countdown.php:670 elementor/bwp-countdown.php:777
+#: elementor/bwp-countdown.php:985 elementor/bwp-countdown.php:1133
+#: elementor/bwp-countdown.php:1329 elementor/bwp-countdown.php:1477
+#: elementor/bwp-countdown.php:1673 elementor/bwp-countdown.php:1821
+#: elementor/bwp-countdown.php:2017 elementor/bwp-countdown.php:2165
+#: elementor/bwp-countdown.php:2361 elementor/bwp-countdown.php:2509
+#: elementor/bwp-countdown.php:2705 elementor/bwp-countdown.php:2853
+#: elementor/bwp-countdown.php:3049 elementor/bwp-countdown.php:3197
+#: elementor/bwp-marquee-text.php:336
+msgid "Text Shadow"
+msgstr ""
+
+#: elementor/bwp-countdown.php:827 elementor/bwp-testimonial.php:1109
+msgid "Size"
+msgstr ""
+
+#: elementor/bwp-countdown.php:839 elementor/bwp-info-box.php:2531
+#: elementor/bwp-testimonial.php:1558
+msgid "Position"
+msgstr ""
+
+#: elementor/bwp-countdown.php:1020 elementor/bwp-countdown.php:1180
+#: elementor/bwp-countdown.php:1364 elementor/bwp-countdown.php:1524
+#: elementor/bwp-countdown.php:1708 elementor/bwp-countdown.php:1868
+#: elementor/bwp-countdown.php:2052 elementor/bwp-countdown.php:2212
+#: elementor/bwp-countdown.php:2396 elementor/bwp-countdown.php:2556
+#: elementor/bwp-countdown.php:2740 elementor/bwp-countdown.php:2900
+#: elementor/bwp-countdown.php:3084 elementor/bwp-countdown.php:3244
+#: elementor/bwp-filter-homepage.php:1079 elementor/bwp-icon-list.php:844
+#: elementor/bwp-image-banner.php:626 elementor/bwp-image-banner.php:712
+#: elementor/bwp-lookbook-products.php:378
+#: elementor/bwp-lookbook-products.php:464 elementor/bwp-marquee-text.php:295
+msgid "Enter your font name"
+msgstr ""
+
+#: elementor/bwp-countdown.php:1023 elementor/bwp-countdown.php:1183
+#: elementor/bwp-countdown.php:1367 elementor/bwp-countdown.php:1527
+#: elementor/bwp-countdown.php:1711 elementor/bwp-countdown.php:1871
+#: elementor/bwp-countdown.php:2055 elementor/bwp-countdown.php:2215
+#: elementor/bwp-countdown.php:2399 elementor/bwp-countdown.php:2559
+#: elementor/bwp-countdown.php:2743 elementor/bwp-countdown.php:2903
+#: elementor/bwp-countdown.php:3087 elementor/bwp-countdown.php:3247
+#: elementor/bwp-filter-homepage.php:1082 elementor/bwp-icon-list.php:847
+#: elementor/bwp-image-banner.php:629 elementor/bwp-image-banner.php:715
+#: elementor/bwp-lookbook-products.php:381
+#: elementor/bwp-lookbook-products.php:467 elementor/bwp-marquee-text.php:298
+msgid "Enter your font name here"
+msgstr ""
+
+#: elementor/bwp-counter.php:23
+msgid "Wpbingo Counter"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:17
+msgid "Wpbingo Coupon Code"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:42
+msgid "Coupon"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:49 elementor/bwp-coupon-code.php:52
+#: elementor/bwp-coupon-code.php:142
+msgid "Coupon Code"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:58 elementor/bwp-coupon-code.php:350
+msgid "Copy Success"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:61
+msgid "Copied!"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:83 elementor/bwp-product-categories.php:774
+#: elementor/bwp_lookbook.php:333
+msgid "Justified"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:128 elementor/bwp-recent-post.php:1772
+#: elementor/bwp-video-popup.php:67 elementor/bwp_lookbook.php:350
+#: function.php:22
+msgid "Default"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:254 elementor/bwp-filter-homepage.php:1043
+#: elementor/bwp-image-grid.php:650 elementor/bwp-image-grid.php:695
+#: elementor/bwp-justified-gallery.php:739
+#: elementor/bwp-justified-gallery.php:784 elementor/bwp-video-popup.php:245
+msgid "Border Color"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:292 elementor/bwp-info-box.php:1319
+#: elementor/bwp-recent-post.php:1788
+msgid "Icon"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:357
+msgid "Copy Success Background"
+msgstr ""
+
+#: elementor/bwp-coupon-code.php:370
+msgid "Copy Success Color"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:16
+msgid "Wpbingo Filter Homepage"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:55
+msgid "Filter Homepage"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:62 elementor/bwp-image-banner.php:74
+#: elementor/bwp-image-banner.php:551 elementor/bwp-info-box.php:1826
+#: elementor/bwp-lookbook-products.php:63
+#: elementor/bwp-lookbook-products.php:303 elementor/bwp-recent-post.php:1463
+#: elementor/bwp-testimonial.php:79 elementor/bwp-testimonial.php:1225
+#: widgets/bwp_ajax_filter.php:274 widgets/feature_product.php:69
+#: widgets/recent_post.php:187
+msgid "Title"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:65 elementor/bwp-image-banner.php:77
+#: elementor/bwp-lookbook-products.php:66 elementor/bwp-testimonial.php:82
+#: elementor/bwp-video-popup.php:36
+msgid "Type your title here"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:102 elementor/bwp-product-list.php:129
+msgid "Loadmore"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:133
+msgid "Tab Content"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:137 elementor/bwp-filter-homepage.php:170
+#: elementor/bwp-product-list.php:68 elementor/bwp-recent-post.php:70
+#: widgets/recent_post.php:193
+msgid "Category"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:138
+msgid "Product"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:145 elementor/bwp-filter-homepage.php:182
+msgid "Order Product"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:841 elementor/bwp-filter-homepage.php:947
+msgid "Title Tabs"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:848
+msgid "Title Name"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:893 elementor/bwp-image-banner.php:561
+#: elementor/bwp-info-box.php:1833 elementor/bwp-lookbook-products.php:313
+#: elementor/bwp-recent-post.php:1477 elementor/bwp-recent-post.php:1498
+msgid "Title Color"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:1021
+#: elementor/bwp-product-categories.php:1202
+msgid "Color Hover"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:1094
+msgid "Show Dividers"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:1097 elementor/bwp-image-banner.php:1211
+#: elementor/bwp-justified-gallery.php:144
+#: elementor/bwp-justified-gallery.php:223
+#: elementor/bwp-product-categories.php:1389 elementor/bwp-recent-post.php:1421
+#: elementor/bwp-video-popup.php:264 elementor/bwp_lookbook.php:245
+#: elementor/bwp_lookbook.php:260 elementor/bwp_lookbook.php:289
+#: widgets/bwp_ajax_filter.php:286 widgets/bwp_ajax_filter.php:301
+#: widgets/bwp_ajax_filter.php:316 widgets/bwp_ajax_filter.php:331
+#: widgets/custom_menu.php:133
+msgid "Yes"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:1138
+msgid "Gap Title Tabs"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:1155
+msgid "Spacing Title Tabs"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:1202
+msgid "Image spacing"
+msgstr ""
+
+#: elementor/bwp-filter-homepage.php:1316 elementor/bwp-product-list.php:941
+msgid "Products Category"
+msgstr ""
+
+#: elementor/bwp-google-maps.php:14
+msgid "Wpbingo Google Maps"
+msgstr ""
+
+#: elementor/bwp-google-maps.php:40 elementor/bwp-google-maps.php:116
+msgid "Map"
+msgstr ""
+
+#: elementor/bwp-google-maps.php:44
+msgid "London Eye, London, United Kingdom"
+msgstr ""
+
+#: elementor/bwp-google-maps.php:48
+msgid "Location"
+msgstr ""
+
+#: elementor/bwp-google-maps.php:65
+msgid "Zoom"
+msgstr ""
+
+#: elementor/bwp-google-maps.php:83 elementor/bwp-image-banner.php:344
+#: elementor/bwp-image-grid.php:303 elementor/bwp-info-box.php:1559
+#: elementor/bwp-info-box.php:2291 elementor/bwp-instagram.php:821
+#: elementor/bwp-justified-gallery.php:201
+#: elementor/bwp-product-categories.php:878 elementor/bwp-recent-post.php:1089
+#: elementor/bwp-team-member.php:997 elementor/bwp-testimonial.php:963
+#: elementor/bwp-video-popup.php:102
+msgid "Height"
+msgstr ""
+
+#: elementor/bwp-google-maps.php:100
+msgid "View"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:20
+msgid "Wpbingo Image Banner"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:57
+msgid "Image Banner"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:64 elementor/bwp-team-member.php:57
+#: elementor/bwp-testimonial.php:60 elementor/bwp-video-popup.php:42
+msgid "Choose Image"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:83 elementor/bwp-info-box.php:78
+#: elementor/bwp-lookbook-products.php:73 elementor/bwp-testimonial.php:88
+msgid "Sub Title"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:86 elementor/bwp-lookbook-products.php:76
+#: elementor/bwp-testimonial.php:91
+msgid "Type your sub title here"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:92 elementor/bwp-image-banner.php:786
+#: elementor/bwp-info-box.php:89 elementor/bwp-info-box.php:1966
+#: elementor/bwp-recent-post.php:1900 elementor/bwp-team-member.php:85
+#: elementor/bwp-team-member.php:1197 elementor/bwp-testimonial.php:121
+#: elementor/bwp-testimonial.php:1365
+msgid "Description"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:95
+msgid "Type your Description here"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:112 elementor/bwp-recent-post.php:155
+msgid "Button label"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:115 elementor/bwp-recent-post.php:158
+msgid "Type your Button label here"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:198 elementor/bwp-instagram.php:98
+msgid "Link"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:201
+msgid "Type your Link here"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:240
+msgid "Postion Content"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:243 elementor/bwp-info-box.php:2345
+msgid "Inside"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:244 elementor/bwp-info-box.php:2346
+msgid "Outside"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:252 elementor/bwp-info-box.php:2357
+msgid "Vertical Alignment"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:322 elementor/bwp-info-box.php:1537
+#: elementor/bwp-info-box.php:2274 elementor/bwp-instagram.php:799
+#: elementor/bwp-lookbook-products.php:182
+#: elementor/bwp-lookbook-products.php:239
+#: elementor/bwp-product-categories.php:856 elementor/bwp-team-member.php:975
+#: elementor/bwp-testimonial.php:941 elementor/bwp-video-popup.php:85
+msgid "Width"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:333 elementor/bwp-info-box.php:1548
+#: elementor/bwp-instagram.php:810 elementor/bwp-lookbook-products.php:263
+#: elementor/bwp-product-categories.php:867 elementor/bwp-recent-post.php:1078
+#: elementor/bwp-team-member.php:986 elementor/bwp-testimonial.php:952
+msgid "Max Width"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:470 elementor/bwp-info-box.php:1721
+#: elementor/bwp-instagram.php:947 elementor/bwp-product-categories.php:1040
+#: elementor/bwp-recent-post.php:1251
+msgid "Zoom In"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:471 elementor/bwp-info-box.php:1722
+#: elementor/bwp-instagram.php:948 elementor/bwp-product-categories.php:1041
+#: elementor/bwp-recent-post.php:1252
+msgid "Zoom Out"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:472 elementor/bwp-info-box.php:1723
+#: elementor/bwp-instagram.php:949 elementor/bwp-product-categories.php:1042
+#: elementor/bwp-recent-post.php:1253
+msgid "Slide"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:473 elementor/bwp-info-box.php:1724
+#: elementor/bwp-instagram.php:950 elementor/bwp-product-categories.php:1043
+#: elementor/bwp-recent-post.php:1254
+msgid "Rotate"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:474 elementor/bwp-info-box.php:1725
+#: elementor/bwp-instagram.php:951 elementor/bwp-product-categories.php:1044
+#: elementor/bwp-recent-post.php:1255
+msgid "Shine"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:475 elementor/bwp-info-box.php:1726
+#: elementor/bwp-instagram.php:952 elementor/bwp-product-categories.php:1045
+#: elementor/bwp-recent-post.php:1256
+msgid "Circle"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:668 elementor/bwp-info-box.php:1895
+#: elementor/bwp-lookbook-products.php:420 elementor/bwp-testimonial.php:1294
+msgid "Subtitle"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:1041
+msgid "Line"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:1150 elementor/bwp-info-box.php:2335
+#: elementor/bwp-product-categories.php:1320 elementor/bwp-recent-post.php:1333
+#: elementor/bwp-team-member.php:1268 elementor/bwp-testimonial.php:1436
+msgid "Content Info"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:1236
+#: elementor/bwp-product-categories.php:1414 elementor/bwp-recent-post.php:1446
+#: elementor/bwp-video-popup.php:289
+msgid "Outline"
+msgstr ""
+
+#: elementor/bwp-image-banner.php:1237
+#: elementor/bwp-product-categories.php:1415 elementor/bwp-recent-post.php:1447
+#: elementor/bwp-video-popup.php:290
+msgid "Inset"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:30
+msgid "Wpbingo Image Grid"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:66 elementor/bwp-justified-gallery.php:58
+msgid "Gallery"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:76 elementor/bwp-image-grid.php:80
+#: elementor/bwp-justified-gallery.php:68
+#: elementor/bwp-justified-gallery.php:72
+msgid "Filter Name"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:78 elementor/bwp-justified-gallery.php:70
+msgid "Type gallery filter name"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:79 elementor/bwp-justified-gallery.php:71
+msgid "Filter name will be used in filter menu."
+msgstr ""
+
+#: elementor/bwp-image-grid.php:90 elementor/bwp-justified-gallery.php:82
+msgid "Is Default Filter?"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:93 elementor/bwp-justified-gallery.php:85
+msgid ""
+"Set this as default active filter. Make sure filter menu is active and "
+"visible. Last active will get priority."
+msgstr ""
+
+#: elementor/bwp-image-grid.php:114 elementor/bwp-justified-gallery.php:106
+#, php-format
+msgid "Filter Group: %1$s"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:117 elementor/bwp-justified-gallery.php:109
+msgid "Happy"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:142 elementor/bwp-justified-gallery.php:134
+msgid "Advance"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:150 elementor/bwp-justified-gallery.php:142
+msgid "Show Filter Menu"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:153 elementor/bwp-justified-gallery.php:147
+msgid "Enable to display filter menu."
+msgstr ""
+
+#: elementor/bwp-image-grid.php:161 elementor/bwp-justified-gallery.php:155
+msgid "Show \"All\" Filter"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:165 elementor/bwp-justified-gallery.php:159
+msgid "Enable to display \"All\" filter in filter menu."
+msgstr ""
+
+#: elementor/bwp-image-grid.php:176 elementor/bwp-justified-gallery.php:170
+msgid "Filter Label"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:178 elementor/bwp-justified-gallery.php:172
+msgid "All"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:179 elementor/bwp-justified-gallery.php:173
+msgid "Type filter label"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:180 elementor/bwp-justified-gallery.php:174
+msgid "Type \"All\" filter label."
+msgstr ""
+
+#: elementor/bwp-image-grid.php:194
+msgid "Columns"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:197
+msgid "1 Column"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:198
+msgid "2 Columns"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:199
+msgid "3 Columns"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:200
+msgid "4 Columns"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:201
+msgid "5 Columns"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:202
+msgid "6 Columns"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:221
+msgid "Even"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:222
+msgid "Fit Rows"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:223
+msgid "Masonry"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:236
+msgid "Enable Lightbox"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:248 elementor/bwp-justified-gallery.php:287
+msgid "Disable On Tablet"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:261 elementor/bwp-justified-gallery.php:300
+msgid "Disable On Mobile"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:304
+msgid "Image height is only applicable for Even layout"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:456 elementor/bwp-justified-gallery.php:545
+msgid "Filter Menu"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:464 elementor/bwp-justified-gallery.php:553
+msgid "Menu"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:484 elementor/bwp-justified-gallery.php:573
+msgid "Filter Buttons"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:666 elementor/bwp-justified-gallery.php:755
+msgid "Active"
+msgstr ""
+
+#: elementor/bwp-image-grid.php:755 elementor/bwp-justified-gallery.php:844
+msgid "Please select an image first to render the grid properly"
+msgstr ""
+
+#: elementor/bwp-info-box.php:21
+msgid "Wpbingo Info Box"
+msgstr ""
+
+#: elementor/bwp-info-box.php:1347 elementor/bwp-info-box.php:1382
+#: elementor/bwp-info-box.php:1846 elementor/bwp-info-box.php:1916
+#: elementor/bwp-info-box.php:1987 elementor/bwp-marquee-text.php:375
+#: elementor/bwp-product-categories.php:1085
+#: elementor/bwp-product-categories.php:1176
+#: elementor/bwp-product-categories.php:1217 elementor/bwp-recent-post.php:1367
+#: elementor/bwp-recent-post.php:1571 elementor/bwp-recent-post.php:1607
+#: elementor/bwp-team-member.php:1218 elementor/bwp-testimonial.php:1245
+#: elementor/bwp-testimonial.php:1315 elementor/bwp-testimonial.php:1386
+#: elementor/bwp-video-popup.php:189 elementor/bwp-video-popup.php:230
+msgid "Background"
+msgstr ""
+
+#: elementor/bwp-info-box.php:1789
+msgid "Odd Item"
+msgstr ""
+
+#: elementor/bwp-info-box.php:1800
+msgid "Even Item"
+msgstr ""
+
+#: elementor/bwp-info-box.php:2342
+msgid "Position Content"
+msgstr ""
+
+#: elementor/bwp-info-box.php:2547 elementor/bwp-testimonial.php:1574
+msgid "Left icon position"
+msgstr ""
+
+#: elementor/bwp-info-box.php:2563 elementor/bwp-testimonial.php:1590
+msgid "Right icon position"
+msgstr ""
+
+#: elementor/bwp-instagram.php:17
+msgid "Wpbingo Instagram"
+msgstr ""
+
+#: elementor/bwp-instagram.php:63
+msgid "Show Like & Comment"
+msgstr ""
+
+#: elementor/bwp-instagram.php:74
+msgid "Likes"
+msgstr ""
+
+#: elementor/bwp-instagram.php:77
+msgid "Number of likes"
+msgstr ""
+
+#: elementor/bwp-instagram.php:86
+msgid "Comments"
+msgstr ""
+
+#: elementor/bwp-instagram.php:89
+msgid "Number of comments"
+msgstr ""
+
+#: elementor/bwp-instagram.php:101
+msgid "Type your link image instagram here"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:25
+msgid "Wpbingo Justified Grid"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:188
+msgid "Show Caption"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:192
+msgid "Make sure to add image caption."
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:221
+msgid "Max row height enable?"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:236
+msgid "Margins"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:259
+msgid "Last Row"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:263
+msgid "No Justify"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:264
+msgid "Justify"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:265
+msgid "Hide"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:275
+msgid "Enable Lightbox?"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:466
+msgid "Hover Cursor"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:487
+msgid "Caption"
+msgstr ""
+
+#: elementor/bwp-justified-gallery.php:530
+msgid "Typography"
+msgstr ""
+
+#: elementor/bwp-lookbook-products.php:17
+msgid "Wpbingo Lookbook Products"
+msgstr ""
+
+#: elementor/bwp-lookbook-products.php:55 elementor/bwp_lookbook.php:49
+msgid "Lookbook"
+msgstr ""
+
+#: elementor/bwp-lookbook-products.php:87
+msgid "No Lookbooks found. Please create a Lookbook first."
+msgstr ""
+
+#: elementor/bwp-lookbook-products.php:100
+msgid "Select Lookbook"
+msgstr ""
+
+#: elementor/bwp-lookbook-products.php:231
+msgid "Products"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:22
+msgid "Wpbingo Marquee"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:50
+msgid "Marquee"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:164
+msgid "Start Visible"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:174
+msgid "Duplicated"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:184
+msgid "Pause On Hover"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:194
+msgid "Direction"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:207
+msgid "Duration"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:219
+msgid "Delay Before Start"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:247 elementor/bwp-marquee-text.php:394
+msgid "Gap"
+msgstr ""
+
+#: elementor/bwp-marquee-text.php:359
+msgid "Second Color"
+msgstr ""
+
+#: elementor/bwp-product-categories.php:19
+msgid "Wpbingo Product Categories"
+msgstr ""
+
+#: elementor/bwp-product-categories.php:55
+msgid "Product Categories"
+msgstr ""
+
+#: elementor/bwp-product-categories.php:62 elementor/bwp-recent-post.php:1540
+msgid "Categories"
+msgstr ""
+
+#: elementor/bwp-product-categories.php:1146 elementor/bwp-team-member.php:67
+#: elementor/bwp-team-member.php:1107 elementor/bwp-testimonial.php:70
+#: elementor/bwp-testimonial.php:1135
+msgid "Name"
+msgstr ""
+
+#: elementor/bwp-product-categories.php:1285
+msgid "Count"
+msgstr ""
+
+#: elementor/bwp-product-list.php:15
+msgid "Wpbingo Product List"
+msgstr ""
+
+#: elementor/bwp-product-list.php:52
+msgid "Product List"
+msgstr ""
+
+#: elementor/bwp-product-list.php:77
+msgid "Source Product"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:19 widgets/recent_post.php:22
+msgid "Wpbingo Recent Post"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:63
+msgid "Recent Post"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:79 widgets/recent_post.php:198
+msgid "Number of Posts"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:82
+msgid "Type your Number of Posts"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:88
+msgid "Excerpt length (in words)"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:91
+msgid "Type your Excerpt length (in words)"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1686
+msgid "Meta"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1768 elementor/bwp-video-popup.php:302
+msgid "Horizontal Align"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1773 elementor/bwp-video-popup.php:305
+msgid "Start"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1775 elementor/bwp-video-popup.php:307
+msgid "End"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1776
+msgid "Space Between"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1777
+msgid "Space Around"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1778
+msgid "Space Evenly"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1796 elementor/bwp-video-popup.php:176
+#: elementor/bwp-video-popup.php:218
+msgid "Icon Color"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1810
+msgid "Icon Font Size"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1826
+msgid "icon Spacing"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1846
+msgid "Date"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1856
+msgid "Date Color"
+msgstr ""
+
+#: elementor/bwp-recent-post.php:1910
+msgid "Description Color"
+msgstr ""
+
+#: elementor/bwp-team-member.php:17
+msgid "Wpbingo Team Member"
+msgstr ""
+
+#: elementor/bwp-team-member.php:70 elementor/bwp-testimonial.php:73
+msgid "Type your name here"
+msgstr ""
+
+#: elementor/bwp-team-member.php:76 elementor/bwp-team-member.php:1152
+#: elementor/bwp-testimonial.php:97 elementor/bwp-testimonial.php:1180
+msgid "Job"
+msgstr ""
+
+#: elementor/bwp-team-member.php:79 elementor/bwp-testimonial.php:100
+msgid "Type your job here"
+msgstr ""
+
+#: elementor/bwp-team-member.php:88 elementor/bwp-testimonial.php:124
+msgid "Type your sub description here"
+msgstr ""
+
+#: elementor/bwp-team-member.php:154
+msgid "Link One"
+msgstr ""
+
+#: elementor/bwp-team-member.php:157 elementor/bwp-team-member.php:166
+#: elementor/bwp-team-member.php:175 elementor/bwp-team-member.php:184
+msgid "Type your link url here"
+msgstr ""
+
+#: elementor/bwp-team-member.php:163
+msgid "Link Two"
+msgstr ""
+
+#: elementor/bwp-team-member.php:172
+msgid "Link Three"
+msgstr ""
+
+#: elementor/bwp-team-member.php:181
+msgid "Link Four"
+msgstr ""
+
+#: elementor/bwp-team-member.php:245
+msgid "Show Social"
+msgstr ""
+
+#: elementor/bwp-testimonial.php:17
+msgid "Wpbingo Testimonial"
+msgstr ""
+
+#: elementor/bwp-testimonial.php:106
+msgid "Star Rating"
+msgstr ""
+
+#: elementor/bwp-testimonial.php:185
+msgid "Show Rating"
+msgstr ""
+
+#: elementor/bwp-testimonial.php:198
+msgid "Gird"
+msgstr ""
+
+#: elementor/bwp-testimonial.php:200
+msgid "Carousel 2"
+msgstr ""
+
+#: elementor/bwp-testimonial.php:1073
+msgid "Rating"
+msgstr ""
+
+#: elementor/bwp-testimonial.php:1083
+msgid "Color rated"
+msgstr ""
+
+#: elementor/bwp-testimonial.php:1096
+msgid "Color not rated"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:14
+msgid "Wpbingo Video Popup"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:26
+msgid "Content"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:33
+msgid "Video Link"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:68
+msgid "Style 1"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:69
+msgid "Style 2"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:119
+msgid "Font Size Icon"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:324
+msgid "Postion"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:327
+msgid "Top"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:328
+msgid "Middle"
+msgstr ""
+
+#: elementor/bwp-video-popup.php:329
+msgid "Bottom"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:20
+msgid "Wpbingo Lookbook"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:157
+msgid "Garenal"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:164
+msgid "Number row per column"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:177
+msgid "Number of Columns >1200px"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:190
+msgid "Number of Columns on 992px to 1199px"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:203
+msgid "Number of Columns on 768px to 991px"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:216
+msgid "Number of Columns on 480px to 767px"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:229
+msgid "Number of Columns in 480px or less than"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:242
+msgid "Show Clipped Content Mobile"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:257
+msgid "Show Navigation"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:269
+msgid "Navigational Style"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:273
+msgid "Hover show"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:274
+msgid "Button Above"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:275
+msgid "Always show"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:286
+msgid "Show Pagination"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:351
+msgid "Slider"
+msgstr ""
+
+#: elementor/bwp_lookbook.php:352
+msgid "Slider 2"
+msgstr ""
+
+#: function.php:23
+msgid "Alias"
+msgstr ""
+
+#: function.php:24
+msgid "All scroll"
+msgstr ""
+
+#: function.php:25
+msgid "Auto"
+msgstr ""
+
+#: function.php:26
+msgid "Cell"
+msgstr ""
+
+#: function.php:27
+msgid "Context menu"
+msgstr ""
+
+#: function.php:28
+msgid "Col-resize"
+msgstr ""
+
+#: function.php:29
+msgid "Copy"
+msgstr ""
+
+#: function.php:30
+msgid "Crosshair"
+msgstr ""
+
+#: function.php:31
+msgid "E-resize"
+msgstr ""
+
+#: function.php:32
+msgid "EW-resize"
+msgstr ""
+
+#: function.php:33
+msgid "Grab"
+msgstr ""
+
+#: function.php:34
+msgid "Grabbing"
+msgstr ""
+
+#: function.php:35
+msgid "Help"
+msgstr ""
+
+#: function.php:36
+msgid "Move"
+msgstr ""
+
+#: function.php:37
+msgid "N-resize"
+msgstr ""
+
+#: function.php:38
+msgid "NE-resize"
+msgstr ""
+
+#: function.php:39
+msgid "NESW-resize"
+msgstr ""
+
+#: function.php:40
+msgid "NS-resize"
+msgstr ""
+
+#: function.php:41
+msgid "NW-resize"
+msgstr ""
+
+#: function.php:42
+msgid "NWSE-resize"
+msgstr ""
+
+#: function.php:43
+msgid "No-drop"
+msgstr ""
+
+#: function.php:44
+msgid "Not-allowed"
+msgstr ""
+
+#: function.php:45
+msgid "Pointer"
+msgstr ""
+
+#: function.php:46
+msgid "Progress"
+msgstr ""
+
+#: function.php:47
+msgid "Row-resize"
+msgstr ""
+
+#: function.php:48
+msgid "S-resize"
+msgstr ""
+
+#: function.php:49
+msgid "SE-resize"
+msgstr ""
+
+#: function.php:50
+msgid "SW-resize"
+msgstr ""
+
+#: function.php:51
+msgid "Text"
+msgstr ""
+
+#: function.php:52
+msgid "URL"
+msgstr ""
+
+#: function.php:53
+msgid "W-resize"
+msgstr ""
+
+#: function.php:54
+msgid "Wait"
+msgstr ""
+
+#: function.php:55
+msgid "Zoom-in"
+msgstr ""
+
+#: function.php:56
+msgid "Zoom-out"
+msgstr ""
+
+#: lib/buy_more.php:42 lib/buy_more.php:99
+msgid "Add Discount"
+msgstr ""
+
+#: lib/extensions/wbc_importer/extension_wbc_importer.php:288
+#: lib/extensions/wbc_importer/extension_wbc_importer.php:290
+msgid "Demo Importer"
+msgstr ""
+
+#: lib/extensions/wbc_importer/extension_wbc_importer.php:295
+msgid ""
+"This demo content importer has been built to make the import process as easy "
+"for you as possible. We&#39;ve done what we can to ensure as little "
+"difficulty as possible. We have also gone the extra mile to add in the extra "
+"things are sorted for you, such as setting the home page, menu, and widgets "
+"- things that aren&#39;t possible with the standard WordPress Importer!</"
+"br></br>\n"
+"                    <strong>Steps to take before using this plugin:</"
+"strong></br></br>\n"
+"\n"
+"    1. The import process will work best on a clean install. You can use a "
+"plugin such as WordPress Reset to clear your data for you.</br>\n"
+"    2. Ensure all plugins are installed beforehand, e.g. WooCommerce - any "
+"plugins that you add content to.</br>\n"
+"    3. Once you start the process, please leave it running and uninteruppted."
+"</br>\n"
+"    4. Enjoy</br>"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/parsers.php:42
+#: lib/extensions/wbc_importer/inc/importer/parsers.php:72
+#: lib/extensions/wbc_importer/inc/importer/parsers.php:80
+msgid "There was an error when reading this WXR file"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/parsers.php:43
+msgid ""
+"Details are shown above. The importer will now try again with a different "
+"parser..."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/parsers.php:84
+#: lib/extensions/wbc_importer/inc/importer/parsers.php:89
+#: lib/extensions/wbc_importer/inc/importer/parsers.php:306
+#: lib/extensions/wbc_importer/inc/importer/parsers.php:502
+msgid ""
+"This does not appear to be a WXR file, missing/invalid WXR version number"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/radium-importer.php:256
+msgid "Theme options Import file could not be found. Please try again."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/radium-importer.php:331
+msgid "Widget Import file could not be found. Please try again."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/radium-importer.php:405
+msgid "Sidebar does not exist in theme (using Inactive)"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/radium-importer.php:427
+msgid "Site does not support widget"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/radium-importer.php:450
+msgid "Widget already exists"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/radium-importer.php:499
+msgid "Imported"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/radium-importer.php:502
+msgid "Imported to Inactive"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/radium-importer.php:509
+msgid "No Title"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:132
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:141
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:192
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:196
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:205
+msgid "Sorry, there has been an error."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:133
+msgid "The file does not exist, please try again."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:176
+msgid "All done."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:176
+msgid "Have fun!"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:177
+msgid "Remember to update the passwords and roles of imported users."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:197
+#, php-format
+msgid ""
+"The export file could not be found at <code>%s</code>. It is likely that "
+"this was caused by a permissions problem."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:213
+#, php-format
+msgid ""
+"This WXR file (version %s) may not be supported by this version of the "
+"importer. Please consider updating."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:238
+#, php-format
+msgid ""
+"Failed to import author %s. Their posts will be attributed to the current "
+"user."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:264
+msgid "Assign Authors"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:265
+msgid ""
+"To make it easier for you to edit and save the imported content, you may "
+"want to reassign the author of the imported item to an existing user of this "
+"site. For example, you may want to import all the entries as <code>admin</"
+"code>s entries."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:267
+#, php-format
+msgid ""
+"If a new user is created by WordPress, a new password will be randomly "
+"generated and the new user&#8217;s role will be set as %s. Manually changing "
+"the new user&#8217;s details will be necessary."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:277
+msgid "Import Attachments"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:280
+msgid "Download and import file attachments"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:297
+msgid "Import author:"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:308
+msgid "or create new user with login name:"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:311
+msgid "as a new user:"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:319
+msgid "assign posts to an existing user:"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:321
+msgid "or assign posts to an existing user:"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:322
+msgid "- Select -"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:372
+#, php-format
+msgid ""
+"Failed to create new user for %s. Their posts will be attributed to the "
+"current user."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:424
+#, php-format
+msgid "Failed to import category %s"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:468
+#, php-format
+msgid "Failed to import post tag %s"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:517
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:739
+#, php-format
+msgid "Failed to import %s %s"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:606
+#, php-format
+msgid "Failed to import &#8220;%s&#8221;: Invalid post type %s"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:643
+#, php-format
+msgid "%s &#8220;%s&#8221; already exists."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:705
+#, php-format
+msgid "Failed to import %s &#8220;%s&#8221;"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:873
+msgid "Menu item skipped due to missing menu slug"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:880
+#, php-format
+msgid "Menu item skipped due to invalid menu slug: %s"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:958
+msgid "Fetching attachments is not enabled"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:971
+msgid "Invalid file type"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1021
+msgid "Remote server did not respond"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1029
+#, php-format
+msgid "Remote server returned error response %1$d %2$s"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1036
+msgid "Remote file is incorrect size"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1041
+msgid "Zero size file downloaded"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1047
+#, php-format
+msgid "Remote file is too large, limit is %s"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1147
+msgid "Import WordPress"
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1154
+#, php-format
+msgid ""
+"A new version of this importer is available. Please update to version %s to "
+"ensure compatibility with newer export files."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1169
+msgid ""
+"Howdy! Upload your WordPress eXtended RSS (WXR) file and we&#8217;ll import "
+"the posts, pages, comments, custom fields, categories, and tags into this "
+"site."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1170
+msgid "Choose a WXR (.xml) file to upload, then click Upload file and import."
+msgstr ""
+
+#: lib/extensions/wbc_importer/inc/importer/wordpress-importer.php:1244
+msgid ""
+"Import <strong>posts, pages, comments, custom fields, categories, and tags</"
+"strong> from a WordPress export file."
+msgstr ""
+
+#: lib/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:121
+msgid "Import Demo"
+msgstr ""
+
+#: lib/footer.php:7 lib/footer.php:8
+msgid "Footer"
+msgstr ""
+
+#: lib/metabox.php:39 lib/metabox.php:51
+msgid "Upload/Add image"
+msgstr ""
+
+#: lib/metabox.php:40 lib/metabox.php:52
+msgid "Remove image"
+msgstr ""
+
+#: lib/metabox.php:493
+msgid "Featured Video URL"
+msgstr ""
+
+#: lib/metabox.php:496
+msgid "Enter the Featured Video URL field."
+msgstr ""
+
+#: lib/metabox.php:554
+msgid "Images"
+msgstr ""
+
+#: lib/metabox.php:556
+msgid "Upload Images"
+msgstr ""
+
+#: lib/shortcode.php:46
+msgid "Facebook"
+msgstr ""
+
+#: lib/shortcode.php:52
+msgid "Twitter"
+msgstr ""
+
+#: lib/shortcode.php:58
+msgid "LinkedIn"
+msgstr ""
+
+#: lib/shortcode.php:64
+msgid "Pinterest"
+msgstr ""
+
+#: widgets-template/bwp-ajax-filter/pagination.php:30
+#: widgets-template/bwp-ajax-filter/result-count.php:22
+msgid "Showing the single result"
+msgstr ""
+
+#: widgets-template/bwp-ajax-filter/pagination.php:32
+#: widgets-template/bwp-ajax-filter/result-count.php:7
+#: widgets-template/bwp-ajax-filter/result-count.php:24
+#, php-format
+msgid "Showing all %d results"
+msgstr ""
+
+#: widgets/bwp_ajax_filter.php:6
+msgid "Allows you to filter atribute,price products"
+msgstr ""
+
+#: widgets/bwp_ajax_filter.php:12
+msgid "Wpbingo Ajax Filter"
+msgstr ""
+
+#: widgets/bwp_ajax_filter.php:71
+msgid "Please active woocommerce plugin or install woomcommerce plugin first!"
+msgstr ""
+
+#: widgets/bwp_ajax_filter.php:280
+msgid "Show Categories"
+msgstr ""
+
+#: widgets/bwp_ajax_filter.php:295
+msgid "Show Filter Price"
+msgstr ""
+
+#: widgets/bwp_ajax_filter.php:310
+msgid "Show Number Of Product"
+msgstr ""
+
+#: widgets/bwp_ajax_filter.php:325
+msgid "Show Brand"
+msgstr ""
+
+#: widgets/bwp_ajax_filter.php:341
+msgid "Attribute"
+msgstr ""
+
+#: widgets/bwp_ajax_filter.php:368
+msgid "color"
+msgstr ""
+
+#: widgets/custom_menu.php:128
+msgid "Vetical Menu"
+msgstr ""
+
+#: widgets/feature_product.php:16
+msgid "Wpbingo Feature Product Widget"
+msgstr ""
+
+#: widgets/feature_product.php:22
+msgid "Wpbingo Feature Product"
+msgstr ""
+
+#: widgets/feature_product.php:75
+msgid "Number of Products"
+msgstr ""
+
+#: widgets/megamenu.php:7 widgets/megamenu.php:8
+msgid "Mega Menu"
+msgstr ""
+
+#: widgets/recent_post.php:16
+msgid "Wpbingo Recent Post Widget"
+msgstr ""
+
+#: widgets/recent_post.php:204
+msgid "Excerpt length (in words): "
+msgstr ""
+
+#: widgets/recent_post.php:211
+msgid "Template"
+msgstr ""

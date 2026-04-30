@@ -1,0 +1,67 @@
+/* Revolution Slider ---------------------------------------------------------*/
+.elementor-widget-slider_revolution{
+	.next-slider{
+		@media(max-width: 1655px){
+			.tp-leftarrow{
+				@include transform(translate(30px, -25px) !important);
+			}
+			.tp-rightarrow{
+				@include transform(translate(-30px, -25px) !important);
+				right: 0 !important;
+				left: auto !important;
+			}
+		}
+		.tparrows{
+			@include opacity-h();
+			@include transition(all .2s ease);
+		}
+		&:hover{
+			.tparrows{
+				@include opacity-s();
+			}
+		}
+		@media(max-width: $screen-md-max){
+			.tparrows{
+				@include opacity-s();
+			}
+			.tp-leftarrow{
+				@include transform(translate(15px, -25px) !important);
+			}
+			.tp-rightarrow{
+				@include transform(translate(-15px, -25px) !important);
+				right: 0 !important;
+				left: auto !important;
+			}
+		}
+		@media(max-width: $screen-md-max){
+			.tp-bullets{
+				@include transform(translate(-50%, -45px) !important);
+			}
+		}
+	}
+	.next-slider-2{
+		@media(max-width: 1440px){
+			.tp-bullets{
+				@include transform(translate(-400px, -60px) !important);
+			}
+		}
+		@media(max-width: $screen-md-max){
+			.tp-bullets{
+				@include transform(translate(-300px, -60px) !important);
+			}
+		}
+	}
+	.button-slider{
+		position: relative;
+		overflow: hidden;
+		display: inline-block;
+		@media(max-width: $screen-xs-max){
+			padding: 0 30px !important;
+			line-height: 45px !important;
+			font-size: 13px !important;
+		}
+	}
+}
+
+
+

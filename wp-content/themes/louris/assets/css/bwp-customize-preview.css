@@ -1,0 +1,116 @@
+/*
+ * Header Builder
+ * Customize Preview
+ */
+.bwp-header .customize-partial-edit-shortcut button,
+.bwp-mobile_offcanvas .customize-partial-edit-shortcut button,
+.customize-partial-edit-shortcut button.bwp-item-customizer-focus {
+  border-radius: 0;
+  text-shadow: none;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  border: none;
+  min-width: 23px;
+  min-height: 23px;
+  width: 23px;
+  height: 23px;
+}
+.bwp-header .customize-partial-edit-shortcut button svg,
+.bwp-mobile_offcanvas .customize-partial-edit-shortcut button svg,
+.customize-partial-edit-shortcut button.bwp-item-customizer-focus svg {
+  min-width: 15px;
+  min-height: 15px;
+  width: 15px;
+  height: 15px;
+}
+
+.bwp-header .customize-partial-edit-shortcut,
+.bwp-mobile_offcanvas .customize-partial-edit-shortcut {
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transition: ease opacity 300ms;
+  transition: ease opacity 300ms;
+}
+.bwp-header .customize-partial-edit-shortcut.bwp-customize-partial-edit-column-shortcut,
+.bwp-mobile_offcanvas .customize-partial-edit-shortcut.bwp-customize-partial-edit-column-shortcut {
+  right: -7px;
+  left: auto;
+}
+.bwp-header .bwp-column:hover > .customize-partial-edit-shortcut,
+.bwp-header .bwp-builder-item:hover > .customize-partial-edit-shortcut,
+.bwp-mobile_offcanvas .bwp-column:hover > .customize-partial-edit-shortcut,
+.bwp-mobile_offcanvas .bwp-builder-item:hover > .customize-partial-edit-shortcut {
+  opacity: 1;
+  visibility: visible;
+}
+.bwp-header .bwp-builder-item,
+.bwp-mobile_offcanvas .bwp-builder-item {
+  position: relative;
+}
+.bwp-header .bwp-builder-item .customize-partial-edit-shortcut,
+.bwp-mobile_offcanvas .bwp-builder-item .customize-partial-edit-shortcut {
+  left: 30px;
+}
+.bwp-header .bwp-column > .customize-partial-edit-shortcut svg,
+.bwp-mobile_offcanvas .bwp-column > .customize-partial-edit-shortcut svg {
+  width: 12px;
+  height: 12px;
+  min-width: 12px;
+  min-height: 12px;
+  top: -2px;
+  position: relative;
+}
+.bwp:hover .bwp-mobile-offcanvas-rows > .customize-partial-edit-shortcut,
+.bwp-mobile_offcanvas:hover .bwp-mobile-offcanvas-rows > .customize-partial-edit-shortcut {
+  opacity: 1;
+  visibility: visible;
+}
+
+button.customize-partial-edit-shortcut-button {
+  background-color: #3582c4 !important;
+  color: #FFF !important;
+  line-height: 1 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+div[data-customize-partial-type=nav_menu_instance] > .customize-partial-edit-shortcut,
+#site-navigation .customize-partial-edit-shortcut-button,
+#site-navigation-mobile .customize-partial-edit-shortcut-button {
+  display: none;
+}
+
+.bwp-row-wrapper,
+.bwp-mobile_offcanvas,
+.bwp-column {
+  position: relative;
+  outline-offset: -1px;
+  outline: 1px solid transparent;
+  -webkit-transition: ease outline 300ms;
+  transition: ease outline 300ms;
+}
+.bwp-row-wrapper > .customize-partial-edit-shortcut,
+.bwp-mobile_offcanvas > .customize-partial-edit-shortcut,
+.bwp-column > .customize-partial-edit-shortcut {
+  top: 0;
+  left: 30px;
+}
+.bwp-row-wrapper:hover,
+.bwp-mobile_offcanvas:hover,
+.bwp-column:hover {
+  outline-color: #007cba;
+}
+.bwp-row-wrapper:hover > .customize-partial-edit-shortcut,
+.bwp-mobile_offcanvas:hover > .customize-partial-edit-shortcut,
+.bwp-column:hover > .customize-partial-edit-shortcut {
+  opacity: 1;
+  visibility: visible;
+}
+
+.bwp-mobile_offcanvas .bwp-mobile-offcanvas-rows > .customize-partial-edit-shortcut button {
+  top: -15px;
+  left: -15px;
+}
+.bwp-hidden-widgets {
+  display: none;
+}

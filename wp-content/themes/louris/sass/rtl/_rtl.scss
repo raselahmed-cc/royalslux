@@ -1,0 +1,249 @@
+// Support for RTL (Right to Left) & non-latin fonts
+
+.rtl{
+	direction: rtl;
+	@media (min-width: 1200px){
+		.col-xl-2-4 {
+			width: 20%;
+		}
+	}
+  .text-left{
+    text-align: right !important;
+  }
+	.text-center {
+		text-align: center !important;
+	}
+  .text-right{
+    text-align: left !important;
+  }
+  .bwp-offcanvas-menu {
+    @include transform(translate3d(100%, 0, 0));
+    right: 0;
+  }
+  .bwp-component-search-icon,.bwp-component-search-icon-text{
+    margin-left: 25px;
+  }
+  .products-list.grid{
+    .product-wapper{
+      .products-thumb .product-button{
+        >*{
+          @include transform(translate(-20px));
+          &:after{
+            border-color: transparent var(--gray-dark, $gray-dark) transparent transparent;
+          }
+        }
+        &.tooltip{
+          >*{
+            &:hover{
+              &:before,&:after{
+                @include transform(translate(8px ,-50%));
+              }
+            }
+          }
+        } 
+      }
+      &.content-product4{
+        .products-content .wishlish-product{
+          .woosw-wishlist {
+            &:after{
+              border-color: transparent var(--gray-dark, $gray-dark) transparent transparent;
+            }
+          }
+          &.tooltip{
+            .woosw-wishlist {
+              &:hover{
+                &:before,&:after{
+                  @include transform(translate(8px ,-50%));
+                }
+              }
+            }
+          } 
+        }
+      }
+    }
+  }
+  .single-product{
+    .container-image-single{
+      .bwp-slider-arrow{
+        &.swiper-button-prev{
+          left: 20px;
+          right: auto;
+        }
+        &.swiper-button-next{
+          right: 20px;
+          left: auto;
+        }
+      }
+    }
+    .share-content .social-share .button-social-close{
+      @include transform(translate(-50%, -50%));
+    }
+    .social-icon .social-share{
+      transition: right 0.2s cubic-bezier(0.4, 0, 1, 1), transform 0.3s ease-out;
+    }
+  } 
+  .bwp-header .header-page-link .login-header .wp-dropdown-my-account{
+    left: 0;
+    right: auto;
+  } 
+  .wpbingo-newsletter.newsletter-default .content-newsletter .clearfix {
+    order: 1;
+  }
+  .wpbingo-newsletter.newsletter-default .content-newsletter .wpcf7-form-control-wrap {
+    order: 2;
+  }
+	.menu-left .wpbingo-menu-mostsearch .bwp-navigation ul > li.level-0.mega-menu.mega-menu-fullwidth-width > .sub-menu{
+		left: 50% !important;
+		right:auto !important;
+	}
+  .widget.widget_categories ul li:hover{
+    a, span{
+      &:before{
+        @include transform( rotate(180deg) );
+      }
+    }
+  }
+  .woocommerce-pagination > ul.page-numbers li a{
+    &.prev{
+      &:before{
+        content: "\e904";
+      }
+    }
+    &.next{
+      &:before{
+        content: "\e903";
+      }
+    }
+  }
+  .woocommerce-error,
+  .alert-success, .woocommerce-message {
+    .wc-forward{
+      &:after{
+        @include transform(rotate(180deg));
+      }
+    }
+  }
+  .filter_sideout .sidebar-product-filter {
+    @include transform(translateX(330px));
+  }
+  @media (min-width: $screen-lg){
+    .forcefullwidth_wrapper_tp_banner{
+        .rev_slider_wrapper.fullwidthbanner-container{
+            padding-right: 270px !important;
+            padding-left: 0 !important;
+        }
+    }
+  }
+  .wpb_single_image.vc_align_left{
+    text-align: right;
+  }
+  .wpb_single_image.vc_align_right{
+    text-align: left;
+  }
+  .bwp-filter-homepage .bwp-filter-heading{
+    ul{
+        left: 0;
+        right: auto;
+        @media (max-width: $screen-sm-max){
+            right: -80px;
+            left: auto;
+        }
+    }
+  }
+  .bwp-header .block-top-link > .widget .widget-custom-menu > div{
+    left: auto;
+    right: 0;
+  }
+  #bwp-topbar .topbar-right .block-top-link > .widget .widget-custom-menu > div{
+    right: auto;
+    left: 0;
+  }
+  .entry-meta > *:not(.sticky-post){
+    &:first-child{
+      padding-left: 14px;
+      padding-right: 0;
+    }
+    &:last-child{
+      padding-left: 0;
+      padding-right: 14px;
+    }
+  }
+  .products-list.grid .product-wapper .products-content .product-button{
+    .yith-wcwl-add-to-wishlist{
+      margin-right: 12px;
+      margin-left: 0;
+      @media (min-width: $screen-md) and (max-width: $screen-md-max){
+          margin-right: 2px; 
+          margin-left: 0; 
+      } 
+    }
+  }
+  .bwp-filter-homepage .bwp-filter-heading .bwp-filter-toggle{
+    margin-left: 0;
+    padding-left: 0;
+    margin-right: 23px;
+    padding-right: 23px;
+    &:before{
+        right: -3px;
+        left: auto;
+    }
+    @media (max-width: $screen-sm-max){
+        margin-right: 0;
+        padding-right: 0;
+        margin-left: 23px;
+        padding-left: 23px;
+        &:before{
+            right: -3px;
+            left: auto !important;
+        }
+    }
+  }
+  .bwp-filter-homepage.loadmore.style .bwp-filter-heading ul.filter-orderby li{
+    @media (min-width: $screen-sm){
+        &:last-child{
+            padding-left: 0;
+            padding-right: 22px;
+        }
+        &:first-child{
+            padding-right: 0;
+            padding-left: 22px;
+        }
+    }
+  }
+  .wpbingo-newsletter .content-newsletter input[type="email"]::placeholder{
+	  text-align:right;
+  }
+  .bwp-top-bar .woocommerce-result-count{
+	  display:inline-block !important;
+	  @media (max-width:$screen-md-max){
+		  display:none !important;
+	  }
+  }
+	.onsale:before{
+		border-right-color: transparent;
+		border-left-color: #ff4646;
+	}
+	.bwp-header .header-campbar .marquee_text_content ul li{
+		transform: translate(100%);
+	}
+	.mm-menu.mm-rtl .mm-listview>li>a:not(.mm-next), .mm-menu.mm-rtl .mm-listview>li>span:not(.mm-next){
+		padding-right: 0 !important;
+	}
+	.mm-menu.mm-rtl .mm-navbar .mm-btn:first-child{
+		left: 0;
+		right: auto;
+	}
+  .post_format-post-format-gallery .gallery-slider{
+    .bwp-slider-arrow{
+      &.swiper-button-prev {
+        left: 15px;
+        right: auto;
+      }
+      &.swiper-button-next {
+        left: 55px;
+        right: auto;
+      }
+    }
+    
+  }
+}

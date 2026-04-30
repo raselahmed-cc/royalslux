@@ -1,0 +1,541 @@
+/************************************************************************************************
+    BLOCK MENU 
+*************************************************************************************************/
+.#{$app-prefix}-menu-wrapper {
+	border-top: 1px solid var(--border-color,$border-color);
+	border-bottom: 4px double var(--border-color,$border-color);
+	.container{display: table;}
+	#primary-navigation{
+		display: table-cell;
+		vertical-align: middle;
+	}
+	.block-cart{
+		display: table-cell;
+		vertical-align: middle;
+		@include rtl-text-align-right();
+		.cart-popup {
+			min-width: 320px;
+			@include rtl-right(0);
+			@include rtl-left(inherit);
+			.cart_list {
+				list-style: none;
+			}
+		}
+	}
+}
+
+/************************************************************************************************
+    BREADCRUMB
+*************************************************************************************************/
+.breadcrumb-noheading{
+	border-top: 1px solid var(--border-color, $border-color);
+	.breadcrumb{
+		color:var(--theme-color,$theme-color);
+		justify-content: flex-start;
+		padding: 20px 0;
+		a{
+			color: var(--text-color, $text-color);
+			position: relative;
+			&:hover {
+				color: $link-hover-color;
+			}
+		}
+		.current{
+			color: var(--theme-color,$theme-color);
+		}
+		.delimiter {
+			margin: 0 5px;
+			color: var(--text-color,$text-color);
+		}
+	}
+}
+.breadcrumb{
+    @include border-radius(0);
+    margin: $breadcrumb-margin;
+    color: $breadcrumb-color;
+    padding: 0;
+	width: 100%;
+	justify-content: center;
+	background: transparent;
+	font-size: calc(var(--font-size-body, 15px) + 1px);
+	a{
+        color: var(--gray-dark,$gray-dark);
+		position:relative;
+        &:hover {
+            color: $link-hover-color;
+        }
+    }
+	.current{
+		color: $link-hover-color;
+	}
+    .delimiter {
+        margin: 0 5px;
+    } 
+}
+
+/* Slideshow -------------------------------------------------------------------------------------- */
+.#{$app-prefix}-slideshow{
+    .wpb-inner{
+        margin-bottom: 0 !important;
+    }
+}
+
+/* Container -------------------------------------------------------------------------------------- */
+.#{$app-prefix}-main{
+    @include box-size($container-bg, $container-padding-top, $container-padding-bottom);
+    .page-title{
+		margin: $page-title-margin;
+		padding: 140px 0;
+    	background-position: center;
+		position:relative;
+		background-repeat: no-repeat;
+		background-size: cover;
+		text-align: center;
+		&.no-pagetitle{
+			padding: 0;
+			border-top: 1px solid var(--border-color, $border-color);
+		}
+		.content-title-heading{
+			display:inline-flex;
+			position:relative;
+			align-items:center;
+		}
+		.back-to-shop{
+			display:none;
+			font-size:0;
+			cursor:pointer;
+			@include rtl-margin-right(10px);
+			position: relative;
+			top: -7px;
+			&.active{
+				display:block;
+			}
+			&:before{
+				content: "\e91a";
+				font-family: wpbingofont;
+				font-size: 25px;
+				line-height: 30px;
+				@include transition(all .3s ease);
+			}
+			&:hover{
+				color: $link-hover-color;
+			}
+		}
+		h1{
+			font-size:var(--font-size-heading, $font-size-heading);
+			text-align: center;
+			margin: 0 0 15px;
+			text-transform: $text-transform--title;
+		}
+		&.empty-image{
+			background:$white;
+			padding-bottom:0;
+			border-top: 1px solid #e9e9e9;
+		}
+		&.dark{
+			.back-to-shop{
+				color: var(--gray-dark,$gray-dark);
+				&:hover{
+					color: $link-hover-color;
+				}
+			}
+			h1{
+				color:var(--gray-dark,$gray-dark);
+			}
+			a{
+				color: var(--gray-dark,$gray-dark);
+				&:hover{
+					color: $link-hover-color;
+				}
+			}
+			.breadcrumb{
+				color:var(--theme-color,$theme-color);
+				font-weight: 400;
+			}
+			.current{
+				color:var(--theme-color,$theme-color);
+			}
+			.delimiter{
+				color:var(--gray-dark,$gray-dark);
+			}
+			ul.woocommerce-product-subcategories{
+				li h2 a{
+					color:var(--gray-dark,$gray-dark);
+					&:hover{
+						color: $link-hover-color;
+					}
+				}
+				&.image_categories li{
+					> a:hover:before{
+						border-color: var(--gray-dark, $gray-dark);
+					}
+					&.active{
+						>a{
+							&:before{
+								border-color: var(--gray-dark, $gray-dark);
+							}
+						}
+					}
+				}
+			}
+		}
+		&.light{
+			.back-to-shop{
+				color:$white;
+			}
+			h1{
+				color:$white;
+			}
+			a{
+				color:$white;
+				&:hover{
+					color:$white;
+				}
+			}
+			.breadcrumb{
+				color:$white;
+			}
+			.current{
+				color:$white;
+			}
+			.delimiter{
+				color:$white;
+			}
+			ul.woocommerce-product-subcategories{
+				li h2 a{
+					color:$white;
+					&:after{
+						background-color:$white;
+					}
+					&:hover{
+						color:$white;
+					}
+				}
+				&.image_categories li{
+					> a:hover:before{
+						border-color:$white;
+					}
+					&.active{
+						>a{
+							&:before{
+								border-color:$white;
+							}
+						}
+					}
+				}
+			}
+		}
+		>.container{
+			position:relative;
+		}
+		@media(max-width: $screen-md-max){
+			padding: 100px 0;
+			margin-bottom: 60px;
+		}
+    }
+}
+
+/* page template default -------------------------------------------------------------------------------------- */
+body.page-template-default{
+	&.header-transparent{
+		.bwp-header{
+			&.header_layout_1{
+				border-bottom: 1px solid rgba($white, .2);
+			}
+		}
+		.#{$app-prefix}-main{
+			.page-title{
+				padding: 300px 0 120px;
+				@media(max-width: $screen-md-max){
+					padding: 200px 0 90px;
+				}
+			}
+		}
+	}
+}
+
+/* Content -------------------------------------------------------------------------------------- */
+.#{$app-prefix}-content{
+    background: $content-bg;
+    @include clearfix();
+}
+/* Pagination -------------------------------------------------------------------------------------- */
+.#{$app-prefix}-pagination{
+    margin: 0;
+}
+
+/************************************************************************************************
+    BLOCK FOOTER 
+*************************************************************************************************/
+
+##{$app-prefix}-footer{
+	background-color: transparent;
+    position: relative;
+    color: $footer-color;
+    border-bottom: $footer-border;
+    z-index: 2;
+    a{
+        &:hover,
+        &:focus,
+        &:active{
+            color: $footer-link-hover-color;
+			@include transition(all .3s ease);
+        }
+    }
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+} 
+
+/* Spacing Footer -------------------------------------------------------------------------------------- */
+body{
+	&:not(.elementor-page){
+		##{$app-prefix}-footer{
+			margin-top: 60px;
+			&:not(.footer-3){
+				padding-top: 80px;
+				border-top: 1px solid var(--border-color, $border-color);
+			}
+		}
+	}
+}
+
+/*  */
+/* Newletter Popup */
+/*  */
+body:not(.page-template-homepage){
+	.newsletterpopup_overlay, .newsletterpopup{
+		display:none !important;
+	}
+}
+.newsletterpopup{
+	position: fixed;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    top: 50%;
+	@include transform(translateY(-50%));
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+	z-index: 9999;
+	.newsletterpopup_overlay{
+		position: fixed;
+		content: "";
+		width: 100%;
+		height: 100%;
+		top: 0;
+		left: 0;
+		margin:0;
+		z-index: 9999;
+		background: rgba(0,0,0,.4);
+		@include opacity-h();
+	}
+	.close-popup {
+		$size: 35px;
+		height: $size;
+		width: $size;
+		z-index: 10;
+		cursor: pointer;
+		position: absolute;
+		top: 15px;
+		@include rtl-right(15px);
+		box-sizing: border-box;
+		line-height: $size;
+		display: inline-block;
+		@include border-radius(50%);
+		background: $white;
+		box-shadow: 0px 1px 12px 2px var(--gray-dark-10,rgba($gray-dark, 0.1));
+		&:before, &:after {
+			$width: 15px;
+			$height: 1px;
+			@include transform(rotate(-45deg));
+			content: '';
+			position: absolute;
+			top: 50%;
+			left: calc(50% - 7px);
+			display: block;
+			height: $height;
+			width: $width;
+			background-color: var(--gray-dark,$gray-dark);
+			@include transition(all .3s ease-out);
+		}
+		&:after {
+			@include transform(rotate(-135deg));
+		}
+		&:hover{
+			&:before, &:after {
+				@include transform(rotate(0deg));
+			}
+		}
+	}
+	.wp-newsletter{
+		position: relative;
+		z-index: 9999;
+		width: 100%;
+		max-width: 720px;
+		margin: auto;
+		overflow: hidden;
+		@include transition(all .5s ease);
+		display: flex;
+		@include transform(scale(.8));
+		@include opacity-h();
+	}
+	.image{
+		max-width: 360px;
+		width: 100%;
+		position: relative;
+		z-index: 3;
+	}
+	.widget{
+		background-color: $white;
+		padding: 15px;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		margin: 0;
+		width: 100%;
+	}
+	.wpbingo-newsletter-popup{
+		padding: 25px 10px;
+		margin:auto;
+		.title-newsletter{
+			font-size: calc(var(--font-size-body, 25px) - 5px);
+			text-transform: $text-transform--title;
+			margin:auto;
+			position:relative;
+			margin-bottom: 20px;
+			span{
+				font-style: italic;
+			}
+		}
+		.text-newsletter{
+			color:var(--text-color,$text-color);
+			font-weight:400;
+			margin-bottom:30px;
+			font-size:calc(var(--font-size-body,15px) + 2px);
+		}
+	}
+	.content-newsletter{
+		width: 100%;
+		margin: 0;
+		display: flex;
+		background: $white;
+		.wpcf7-form-control-wrap{
+			width:100%;
+			.wpcf7-not-valid-tip{
+				bottom: 0;
+			}
+		}
+		input[type="email"]{
+			border: 1px solid var(--border-color, $border-color);
+			@include rtl-padding(0, 120px, 0, 15px);
+			font-size: 14px;
+			background: transparent;
+			line-height: 50px;
+			height: 50px;
+			text-transform: capitalize;
+			width: 100%;
+			&::placeholder{
+				color: #ababab;
+			}
+		}
+		.clearfix{
+			position: relative;
+		}
+		input[type="submit"]{
+			border: 0;
+			background: var(--button-color, $gray-dark);
+			position: absolute;
+			padding: 0 20px;
+			right: 5px;
+			top: 5px;
+			font-size: 15px;
+			font-weight: $font-weight-button;
+			text-transform: $text-transform--button;
+			font-size:calc(var(--font-size-body,15px) - 2px);
+			color: $white;
+			line-height: 40px;
+			height: 40px;
+			cursor: pointer;
+			@include border-radius(0 !important);
+			@include transition(all .3s ease);
+			&:hover{
+				background: $link-hover-color;
+				box-shadow: 0 0 0 .08rem var(--hover-color, $theme-color);
+			}
+		}
+		.ajax-loader{
+			position:absolute;
+		}
+	}
+	&.transition{
+		.wp-newsletter{
+			@include opacity-s();
+			@include transform(scale(1));
+		}
+	}
+	&.show{
+		display: flex;
+		@include opacity-s();
+		.newsletterpopup_overlay{
+			@include opacity-s();
+		}
+	}
+	@media(max-width: $screen-xs-max){
+		.wp-newsletter{
+			min-height: 360px;
+		}
+		.image{
+			display: none;
+		}
+		&.transition{
+			.widget{
+				padding: 30px;
+			}
+		}
+	}
+}
+
+
+/* Copyright -------------------------------------------------------------------------------------- */
+.#{$app-prefix}-copyright{
+    color: $copyright-color;
+    font-size: $copyright-font-size;
+    font-weight: $copyright-font-weight;
+    background: $copyright-bg;
+    font-family: $copyright-font-family;
+    margin-top: 80px;
+	@media (max-width:$screen-sm-max){
+		&:not(.no-padding){padding-bottom:50px};
+	}
+    .#{$block-selector} {
+        .#{$block-heading-selector}{
+            color: $footer-heading-color;
+            text-transform: $footer-heading-transform;
+            margin: $footer-heading-margin;
+            @include font-size(font-size,$footer-heading-font-size);
+        }
+    }
+    .container{
+        padding-bottom: $copyright-padding-bottom;
+        position: relative;
+        padding-top: $copyright-padding-top;
+        &:before{
+			position: absolute;
+			top: 0;
+			content: "";
+			background: #dedede;
+			@include rtl-left(15px);
+			width: calc(100% - 30px);
+			height: 1px;
+        }
+        .payment{
+            @include rtl-text-align-right();
+        }
+    }
+}
